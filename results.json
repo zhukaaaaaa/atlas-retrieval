@@ -1,0 +1,416 @@
+{
+  "bm25": {
+    "metrics": {
+      "recall10": 0.333,
+      "ndcg10": 0.333,
+      "median_ms": 8.25,
+      "p95_ms": 68.82
+    },
+    "queries": [
+      {
+        "lang": "en",
+        "q": "Almaty Kazakhstan",
+        "target": "Almaty",
+        "rank": null,
+        "ms": 3.66
+      },
+      {
+        "lang": "ru",
+        "q": "Алматы Казахстан",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 2.8
+      },
+      {
+        "lang": "kk",
+        "q": "Алматы Қазақстан",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 2.69
+      },
+      {
+        "lang": "en",
+        "q": "capital of France",
+        "target": "Paris",
+        "rank": null,
+        "ms": 68.82
+      },
+      {
+        "lang": "ru",
+        "q": "столица Франции",
+        "target": "Paris",
+        "rank": null,
+        "ms": 1.99
+      },
+      {
+        "lang": "kk",
+        "q": "Франция астанасы",
+        "target": "Paris",
+        "rank": null,
+        "ms": 55.82
+      },
+      {
+        "lang": "en",
+        "q": "Tokyo Japan",
+        "target": "Tokyo",
+        "rank": null,
+        "ms": 13.82
+      },
+      {
+        "lang": "ru",
+        "q": "Токио Япония",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 12.84
+      },
+      {
+        "lang": "kk",
+        "q": "Токио Жапония",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 13.37
+      },
+      {
+        "lang": "en",
+        "q": "capital of Germany",
+        "target": "Berlin",
+        "rank": null,
+        "ms": 68.32
+      },
+      {
+        "lang": "ru",
+        "q": "столица Германии",
+        "target": "Berlin",
+        "rank": null,
+        "ms": 1.89
+      },
+      {
+        "lang": "kk",
+        "q": "Германия астанасы",
+        "target": "Berlin",
+        "rank": null,
+        "ms": 51.45
+      },
+      {
+        "lang": "en",
+        "q": "Tashkent Uzbekistan",
+        "target": "Tashkent",
+        "rank": null,
+        "ms": 3.49
+      },
+      {
+        "lang": "ru",
+        "q": "Ташкент Узбекистан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 3.3
+      },
+      {
+        "lang": "kk",
+        "q": "Ташкент Өзбекстан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 3.38
+      },
+      {
+        "lang": "en",
+        "q": "capital of Italy",
+        "target": "Rome",
+        "rank": null,
+        "ms": 67.36
+      },
+      {
+        "lang": "ru",
+        "q": "столица Италии",
+        "target": "Rome",
+        "rank": null,
+        "ms": 1.52
+      },
+      {
+        "lang": "kk",
+        "q": "Италия астанасы",
+        "target": "Rome",
+        "rank": null,
+        "ms": 56.8
+      }
+    ]
+  },
+  "dense": {
+    "metrics": {
+      "recall10": 0.722,
+      "ndcg10": 0.694,
+      "median_ms": 4.574999999999999,
+      "p95_ms": 7.5
+    },
+    "queries": [
+      {
+        "lang": "en",
+        "q": "Almaty Kazakhstan",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 7.5
+      },
+      {
+        "lang": "ru",
+        "q": "Алматы Казахстан",
+        "target": "Almaty",
+        "rank": 3,
+        "ms": 4.16
+      },
+      {
+        "lang": "kk",
+        "q": "Алматы Қазақстан",
+        "target": "Almaty",
+        "rank": null,
+        "ms": 5.5
+      },
+      {
+        "lang": "en",
+        "q": "capital of France",
+        "target": "Paris",
+        "rank": 1,
+        "ms": 6.45
+      },
+      {
+        "lang": "ru",
+        "q": "столица Франции",
+        "target": "Paris",
+        "rank": 1,
+        "ms": 4.43
+      },
+      {
+        "lang": "kk",
+        "q": "Франция астанасы",
+        "target": "Paris",
+        "rank": null,
+        "ms": 5.45
+      },
+      {
+        "lang": "en",
+        "q": "Tokyo Japan",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 4.43
+      },
+      {
+        "lang": "ru",
+        "q": "Токио Япония",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 4.11
+      },
+      {
+        "lang": "kk",
+        "q": "Токио Жапония",
+        "target": "Tokyo",
+        "rank": null,
+        "ms": 4.17
+      },
+      {
+        "lang": "en",
+        "q": "capital of Germany",
+        "target": "Berlin",
+        "rank": 1,
+        "ms": 4.28
+      },
+      {
+        "lang": "ru",
+        "q": "столица Германии",
+        "target": "Berlin",
+        "rank": 1,
+        "ms": 4.52
+      },
+      {
+        "lang": "kk",
+        "q": "Германия астанасы",
+        "target": "Berlin",
+        "rank": null,
+        "ms": 4.5
+      },
+      {
+        "lang": "en",
+        "q": "Tashkent Uzbekistan",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 4.74
+      },
+      {
+        "lang": "ru",
+        "q": "Ташкент Узбекистан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 4.81
+      },
+      {
+        "lang": "kk",
+        "q": "Ташкент Өзбекстан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 4.66
+      },
+      {
+        "lang": "en",
+        "q": "capital of Italy",
+        "target": "Rome",
+        "rank": 1,
+        "ms": 4.42
+      },
+      {
+        "lang": "ru",
+        "q": "столица Италии",
+        "target": "Rome",
+        "rank": 1,
+        "ms": 5.67
+      },
+      {
+        "lang": "kk",
+        "q": "Италия астанасы",
+        "target": "Rome",
+        "rank": null,
+        "ms": 4.63
+      }
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "recall10": 0.833,
+      "ndcg10": 0.662,
+      "median_ms": 9.215,
+      "p95_ms": 53.78
+    },
+    "queries": [
+      {
+        "lang": "en",
+        "q": "Almaty Kazakhstan",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 6.56
+      },
+      {
+        "lang": "ru",
+        "q": "Алматы Казахстан",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 5.94
+      },
+      {
+        "lang": "kk",
+        "q": "Алматы Қазақстан",
+        "target": "Almaty",
+        "rank": 1,
+        "ms": 5.74
+      },
+      {
+        "lang": "en",
+        "q": "capital of France",
+        "target": "Paris",
+        "rank": 2,
+        "ms": 53.78
+      },
+      {
+        "lang": "ru",
+        "q": "столица Франции",
+        "target": "Paris",
+        "rank": 2,
+        "ms": 5.05
+      },
+      {
+        "lang": "kk",
+        "q": "Франция астанасы",
+        "target": "Paris",
+        "rank": null,
+        "ms": 49.13
+      },
+      {
+        "lang": "en",
+        "q": "Tokyo Japan",
+        "target": "Tokyo",
+        "rank": 2,
+        "ms": 11.87
+      },
+      {
+        "lang": "ru",
+        "q": "Токио Япония",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 12.63
+      },
+      {
+        "lang": "kk",
+        "q": "Токио Жапония",
+        "target": "Tokyo",
+        "rank": 1,
+        "ms": 12.61
+      },
+      {
+        "lang": "en",
+        "q": "capital of Germany",
+        "target": "Berlin",
+        "rank": 2,
+        "ms": 44.38
+      },
+      {
+        "lang": "ru",
+        "q": "столица Германии",
+        "target": "Berlin",
+        "rank": 2,
+        "ms": 4.43
+      },
+      {
+        "lang": "kk",
+        "q": "Германия астанасы",
+        "target": "Berlin",
+        "rank": null,
+        "ms": 39.7
+      },
+      {
+        "lang": "en",
+        "q": "Tashkent Uzbekistan",
+        "target": "Tashkent",
+        "rank": 3,
+        "ms": 6.52
+      },
+      {
+        "lang": "ru",
+        "q": "Ташкент Узбекистан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 5.83
+      },
+      {
+        "lang": "kk",
+        "q": "Ташкент Өзбекстан",
+        "target": "Tashkent",
+        "rank": 1,
+        "ms": 5.76
+      },
+      {
+        "lang": "en",
+        "q": "capital of Italy",
+        "target": "Rome",
+        "rank": 2,
+        "ms": 42.53
+      },
+      {
+        "lang": "ru",
+        "q": "столица Италии",
+        "target": "Rome",
+        "rank": 2,
+        "ms": 5.05
+      },
+      {
+        "lang": "kk",
+        "q": "Италия астанасы",
+        "target": "Rome",
+        "rank": null,
+        "ms": 35.98
+      }
+    ]
+  },
+  "bytes": {
+    "index.db": 90812416,
+    "model_quantized.onnx": 118308126,
+    "tokenizer.json": 17082913,
+    "vectors.npz": 7725138
+  }
+}
