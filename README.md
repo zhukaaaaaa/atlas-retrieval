@@ -42,3 +42,31 @@ SQLite and vectors occupy 98,537,554 bytes. With model and tokenizer the runtime
 ## Sources
 
 [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reformatted with localized country names and aliases. [Python documentation](https://docs.python.org/3/) sampled at build time. [MiniLM ONNX weights](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2). Generated data and weights are excluded from Git.
+
+## Run the city-only container
+
+    docker build -t atlas:local .
+    docker run --rm -p 127.0.0.1:8765:8765 atlas:local
+
+The build downloads the checksum-verified model assets and indexes GeoNames from scratch. Local data and crawled pages stay outside the image. The container uses the 5,000 most populous city records for dense retrieval. Its results can differ from the experiment above. Run the suite with `docker run --rm atlas:local python -m unittest -v`. GitHub Actions builds the image, runs these tests, starts the service and exercises its published port on pushes and pull requests.
+
+## Local HTTP benchmark
+
+With Atlas running, use a second terminal.
+
+    python benchmark.py --mode hybrid --workers 4 --count 300
+
+One Windows CPU run on the original local index (234,911 documents and 5,003 vectors). Four concurrent clients repeated six city queries with k=5 over loopback. Each mode had six warmup requests. Latency includes HTTP and JSON decoding. Percentiles use nearest rank. Failed requests include timeouts, errors and empty result sets. This measures a small warm workload, not production capacity or search relevance.
+
+| Mode | Successes | Requests/s | p50 ms | p95 ms | p99 ms |
+|---|---:|---:|---:|---:|---:|
+| Hybrid | 300/300 | 165.77 | 21.45 | 51.80 | 63.14 |
+| BM25 | 300/300 | 195.33 | 18.31 | 46.92 | 60.17 |
+| Dense | 300/300 | 216.80 | 14.33 | 34.93 | 40.50 |
+
+## Operations
+
+- GET /health returns process status. GET /ready checks that the database has a row and the vector index contains IDs. Use /ready for container health checks.
+- One JSON event per GET reports the route category, status and server latency. Access events omit query strings and document IDs.
+- Set ATLAS_EMF=1 to emit CloudWatch Embedded Metric Format to stdout. Forward these events via an ECS awslogs driver to collect Requests, Errors (5xx) and LatencyMs in the Atlas namespace by Service and Route. This option alone does not create resources or transmit logs.
+- Keep the demo on loopback. For public workloads put a production HTTP server with bounded concurrency, TLS and rate limits in front of the search code. The included threaded Python server is intended for local evaluation.
