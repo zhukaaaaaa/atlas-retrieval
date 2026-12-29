@@ -1,5 +1,9 @@
 # Atlas | Multilingual retrieval lab
 
+[**Live demo on AWS**](https://13.127.46.229/) · [Deployed source](https://github.com/zhukaaaaaa/atlas-retrieval/tree/9173c70d741c89bf63be75df271d25bd5f7d12fb)
+
+Try `Алматы Қазақстан` and switch between Hybrid, BM25 and MiniLM to compare rankings. The demo uses BM25 over 234,908 city records and MiniLM embeddings for the 5,000 most populous cities. It runs in Docker on Amazon EC2 behind Nginx with HTTPS.
+
 Search city records and a small set of crawled pages in English, Russian and Kazakh. Compare the candidate ranks behind each hybrid result in the browser or fetch the text through a local JSON API.
 
 ## Reproduce the demo
