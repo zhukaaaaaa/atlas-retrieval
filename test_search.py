@@ -13,6 +13,21 @@ class RankingTests(unittest.TestCase):
     def setUpClass(cls):
         cls.engine = Search(reranker=ReverseRanking())
 
+    def test_city_suffix(self):
+        for mode in ('hybrid', 'adaptive', 'rerank'):
+            for q in ('Қостанай қаласы', 'ҚОСТАНАЙ ҚАЛАСЫ?', 'Шымкент қаласы'):
+                rows = self.engine.query(q, mode)['results']
+                self.assertEqual(rows[0]['title'], 'Shymkent' if q.startswith('Ш') else 'Kostanay')
+                self.assertEqual(rows[0]['ranks']['city'], 1)
+                self.assertEqual(len(rows), len({r['id'] for r in rows}))
+                self.assertEqual(self.engine.query(q, mode, 1)['results'], rows[:1])
+
+    def test_city_ambiguity(self):
+        for q in ('Қазақстан қаласы', 'қаласы', 'Қостанай қаласы ауа райы', 'Белгісізхх қаласы'):
+            self.assertFalse(any('city' in r['ranks'] for r in self.engine.query(q)['results']))
+        for mode in ('dense', 'bm25'):
+            self.assertFalse(any('city' in r['ranks'] for r in self.engine.query('Қостанай қаласы', mode)['results']))
+
     def test_only_window_reordered(self):
         def ids(mode, k):
             return [r["id"] for r in self.engine.query("Almaty", mode, k)["results"]]

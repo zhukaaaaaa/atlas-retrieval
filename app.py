@@ -21,6 +21,17 @@ from prometheus_client import start_http_server
 
 NEURAL = ('rerank', 'adaptive')
 
+def unique_city(db, query):
+    """For Kazakh '<name> қаласы', trust only an unambiguous GeoNames hit."""
+    match = re.fullmatch(r'\s*([а-яёәғқңөұүһі]{2,})\s+қаласы[?.!]?\s*', query.casefold())
+    if not match:
+        return None
+    rows = db.execute(
+        "SELECT rowid FROM docs WHERE docs MATCH ? AND url LIKE 'https://www.geonames.org/%' LIMIT 2",
+        ('{title aliases} : "' + match[1] + '"',)
+    ).fetchall()
+    return rows[0][0] if len(rows) == 1 else None
+
 class Search:
     def __init__(self, *, capital_lookup=True, reranker=None, cache=None):
         self.cache = cache
@@ -78,25 +89,29 @@ class Search:
         def score(key):
             return sum(1/(12+r) for r in ranks[key].values())
         ordered = sorted(ranks,key=score,reverse=True)
-        capital = None
-        if mode in ('hybrid', *NEURAL) and self.capitals:
-            capital = self.capitals.resolve(q)
-            if capital is not None:
-                ranks.setdefault(capital, {})['capital'] = 1
-                ordered = [capital] + [key for key in ordered if key != capital]
+        pinned = None
+        if mode in ('hybrid', *NEURAL):
+            pinned = self.capitals.resolve(q) if self.capitals else None
+            reason = 'capital'
+            if pinned is None:
+                pinned = unique_city(db, q)
+                reason = 'city'
+            if pinned is not None:
+                ranks.setdefault(pinned, {})[reason] = 1
+                ordered = [pinned] + [key for key in ordered if key != pinned]
         results=[]
         use_model = mode in NEURAL
         if mode == 'adaptive' and ordered:
             fields = db.execute('select title,body,aliases from docs where rowid=?',
                                 (ordered[0],)).fetchone()
             tokens = set(re.findall(r'\w+', ' '.join(fields).casefold()))
-            use_model = capital is None and not set(re.findall(r'\w+', q.casefold())) <= tokens
+            use_model = pinned is None and not set(re.findall(r'\w+', q.casefold())) <= tokens
         depth = max(k, WINDOW) if use_model else k
         for key in ordered[:depth]:
             title,body,url=db.execute('select title,body,url from docs where rowid=?',(key,)).fetchone()
             results.append(dict(id=key,title=title,snippet=body[:270],url=url,ranks=ranks[key]))
         if use_model:
-            offset = int(capital is not None)
+            offset = int(pinned is not None)
             pool = results[offset:WINDOW]
             if pool:
                 docs = [r['title'] + ' ' + r['snippet'].split(' · ')[0] for r in pool]

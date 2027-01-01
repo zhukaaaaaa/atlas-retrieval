@@ -1,0 +1,275 @@
+[
+  {
+    "query": "Алматы Қазақстан",
+    "target": "1526384",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Шымкент қаласы",
+    "target": "1518980",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Ақтөбе Қазақстан",
+    "target": "610611",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 6
+  },
+  {
+    "query": "Қарағанды қаласы",
+    "target": "609655",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Тараз Қазақстан",
+    "target": "1516905",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Қызылорда қаласы",
+    "target": "1519922",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Орал Қазақстан",
+    "target": "608668",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 10
+  },
+  {
+    "query": "Павлодар қаласы",
+    "target": "1520240",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Семей Қазақстан",
+    "target": "1519422",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Атырау қаласы",
+    "target": "610529",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Түркістан Қазақстан",
+    "target": "1517945",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Қостанай қаласы",
+    "target": "1519928",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Петропавл Қазақстан",
+    "target": "1520172",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Көкшетау қаласы",
+    "target": "1522203",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Ақтау Қазақстан",
+    "target": "610612",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Шанхай Қытай",
+    "target": "1796236",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 2
+  },
+  {
+    "query": "Шэньчжэнь қаласы",
+    "target": "1795565",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Гуанчжоу Қытай",
+    "target": "1809858",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 3
+  },
+  {
+    "query": "Ыстанбұл Түркия",
+    "target": "745044",
+    "hybrid": null,
+    "adaptive": null,
+    "rerank": null
+  },
+  {
+    "query": "Нигериядағы Лагос",
+    "target": "2332459",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Хошимин қаласы",
+    "target": "1566083",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Мумбай Үндістан",
+    "target": "1275339",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 2
+  },
+  {
+    "query": "Сан-Паулу Бразилия",
+    "target": "3448439",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Карачи Пәкістан",
+    "target": "1174872",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Йоханнесбург қаласы",
+    "target": "993800",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Ханчжоу Қытай",
+    "target": "1808926",
+    "hybrid": 2,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Нью-Йорк АҚШ",
+    "target": "5128581",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Бангалор Үндістан",
+    "target": "1277333",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Рио-де-Жанейро Бразилия",
+    "target": "3451190",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Сидней Аустралия",
+    "target": "2147714",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Аустралиядағы Мельбурн",
+    "target": "2158177",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Санкт-Петербург Ресей",
+    "target": "498817",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Александрия Мысыр",
+    "target": "361058",
+    "hybrid": 3,
+    "adaptive": 2,
+    "rerank": 2
+  },
+  {
+    "query": "Кейптаун қаласы",
+    "target": "3369157",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Калькутта қаласы",
+    "target": "1275004",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Лос-Анджелес АҚШ",
+    "target": "5368361",
+    "hybrid": 2,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Дубай БАӘ",
+    "target": "292223",
+    "hybrid": 3,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Пусан Оңтүстік Корея",
+    "target": "1838524",
+    "hybrid": 1,
+    "adaptive": 1,
+    "rerank": 1
+  },
+  {
+    "query": "Үрімші Қытай",
+    "target": "1529102",
+    "hybrid": null,
+    "adaptive": null,
+    "rerank": null
+  }
+]

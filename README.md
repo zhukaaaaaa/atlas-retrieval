@@ -4,47 +4,29 @@ Search 234,908 cities in Kazakh, Russian and English. Atlas shows how lexical ma
 
 [**Try the AWS demo**](https://13.127.46.229/) · [Run the experiments](EXPERIMENTS.md) · [Load test](monitoring/direct_results.svg) · [Release checks](RELEASE.md)
 
-The [AWS build](https://github.com/zhukaaaaaa/atlas-retrieval/tree/1d07b9fcf2352902c52a68051a6cc406ad35a72d) includes the cross-encoder. Try [Almaty with reranking](https://13.127.46.229/search?q=Almaty&mode=rerank&k=1) or search for `столица Франции` in Hybrid mode. Redis and the monitoring stack run locally.
+[Architecture](#architecture) | [Engineering note: why Taza outranked Kostanay](KAZAKH_SEARCH.md)
 
-## One query, three rankings
+Try [Almaty with reranking](https://13.127.46.229/search?q=Almaty&mode=rerank&k=1) or search for `столица Франции` in Hybrid mode. Redis and monitoring run locally.
 
-The AWS and local results differ. In an HTTPS check with `k=10`, Hybrid missed Kostanay in the top ten for `Қостанай қаласы`. Rerank and Adaptive placed it second, behind Taza. The table below reports the local experiment.
+## Kazakh city queries
 
-`Қостанай қаласы` means “the city of Kostanay”. On the local index, the first two retrieval methods both miss Kostanay at rank one. The cross-encoder scores the query together with each candidate and recovers it.
+For queries like `Қостанай қаласы`, a generic word can outweigh the city name. Taza has the alias `Таза қаласы`. The updated search checks for a single Cyrillic name followed by `қаласы` and pins a match only when exactly one GeoNames row contains the name token in its title or aliases. Ambiguous matches keep the original ranking. BM25 and Dense remain unchanged.
 
-| Local mode | First | Second | Third |
-|---|---|---|---|
-| BM25 | Taza | Dikirnis | Berbera |
-| Hybrid | Taza | Tsentralnyi | Dikirnis |
-| Adaptive | **Kostanay** | Taza | Tsentralnyi |
+| Correct city at rank one | Before | After |
+|---|---:|---:|
+| Hybrid | 25/39 | 33/39 |
+| Adaptive | 31/39 | 36/39 |
+| Rerank | 26/39 | 31/39 |
 
-Always reranking has a downside. For `Орал Қазақстан` it moved Oral from first to tenth. Adaptive keeps the top match if all query tokens already appear in its title, description or aliases. [Compare all 45 development queries](rerank_results.json).
+These local regression checks combine 15 development queries and 24 previously evaluated city queries. They do not estimate accuracy on new traffic. With the local index and cross-encoder ready, run `python evaluate_kk.py` and compare the output to [before](kk_before.json) and [after](kk_after.json). Each rank is the position of the target GeoNames URL in the first ten results. A null rank means the target was absent.
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A[Browser or JSON client] --> B[FastAPI and Uvicorn]
-    B --> C{Redis cache hit?}
-    C -->|Yes| R[Ranked results]
-    C -->|Miss or disabled| D[Choose retrieval mode]
-    D --> F[SQLite FTS5 · 234,908 cities]
-    D --> G[MiniLM · 5,000 cities]
-    F --> H[Reciprocal rank fusion]
-    G --> H
-    H --> I[Resolve explicit capital questions]
-    I -->|Hybrid or confident match| R
-    I -->|Uncertain Adaptive match| J[Batch up to 2 requests · top 16 each]
-    J -->|Admitted| K[ONNX cross-encoder]
-    J -->|Queue full or deadline| R
-    K --> R
-    B -. metrics .-> P[Prometheus]
-    P --> Q[Grafana]
-```
+![Atlas request path from Nginx through retrieval, location matching and optional reranking](architecture.svg)
 
-The diagram follows the hybrid path. BM25 and MiniLM can also run independently. A structured capital match stays first. When Adaptive falls back, the API sets `fallback` to `hybrid` and skips the cache write.
+The diagram follows the hybrid path. BM25 and MiniLM also run independently. Adaptive skips the cross-encoder for pinned matches and when all query tokens occur in the leading document. On overload it returns the initial order with `fallback=hybrid` and skips the cache write.
 
-## What changed on unseen cities?
+## Earlier comparison on unseen cities
 
 [72 fixed queries](city_holdout.tsv) cover 24 cities absent from the development sets. Each query has one expected GeoNames ID. On the full lexical index with 5,003 dense vectors, Adaptive improved first-place hits from **46 to 55**. It also lost one top-ten hit and increased median latency.
 

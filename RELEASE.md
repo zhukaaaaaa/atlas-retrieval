@@ -1,10 +1,14 @@
 # Atlas · Release checks
 
-The [public EC2 demo](https://13.127.46.229/) runs commit `1d07b9f` with the cross-encoder enabled and Redis disabled. [GitHub Actions](https://github.com/zhukaaaaaa/atlas-retrieval/actions/runs/53126981176) built the default Docker image, ran 22 tests and completed 30 benchmark requests without errors.
+## Previous deployment baseline
+
+The [public EC2 demo](https://13.127.46.229/) ran commit `1d07b9f` with the cross-encoder enabled and Redis disabled. [GitHub Actions](https://github.com/zhukaaaaaa/atlas-retrieval/actions/runs/53126981176) built the default Docker image, ran 22 tests and completed 30 benchmark requests without errors.
 
 After deployment, HTTPS checks returned 200 for the homepage, readiness probe and all three search examples. Rerank returned Almaty first for `Almaty`, and Hybrid returned Paris first for `столица Франции`. Both Adaptive and Rerank returned Kostanay second for `Қостанай қаласы` with `k=10`. The reason for the difference from the local ranking is still unknown.
 
 ## Local verification
+
+The Kazakh ranking update passed 26 tests locally. The [39-query experiment](KAZAKH_SEARCH.md) reproduced the saved after-ranks. The following checks describe the earlier baseline.
 
 - Installed the pinned dependencies into a new Python 3.13 virtual environment on Windows x64. `python -m pip check` reported no broken requirements.
 - Ran 24 tests with the existing index and local model files. The suite passed with default settings and with Redis and the reranker enabled. It covers ranking, queue admission, score splitting, cache bypass, HTTP headers, input bounds and metrics privacy.
