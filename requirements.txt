@@ -1,7 +1,12 @@
+-c constraints.txt
 geonamescache==3.0.2
-Babel==2.17.0
-beautifulsoup4>=4.12,<5
-requests>=2.31,<3
-numpy>=2,<3
-onnxruntime>=1.20,<2
+babel==2.17.0
 tokenizers==0.21.4
+prometheus_client==0.21.1
+fastapi==0.170.9
+uvicorn==0.58.0
+redis==8.2.1
+beautifulsoup4==4.15.0
+requests==2.34.2
+numpy==2.6.0
+onnxruntime==1.32.0

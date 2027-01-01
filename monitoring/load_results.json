@@ -1,0 +1,126 @@
+{
+  "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+  "seconds": 20,
+  "pause_ms": 250,
+  "stages": [
+    {
+      "mode": "hybrid",
+      "vus": 1,
+      "start_ms": 1798750781990,
+      "end_ms": 1798750801860,
+      "requests": 66,
+      "outcomes": {
+        "retained": 66
+      },
+      "failed": 0,
+      "success_rps": 3.32,
+      "p50_ms": 44,
+      "p95_ms": 114,
+      "p99_ms": 127,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 1,
+      "start_ms": 1798750804313,
+      "end_ms": 1798750824231,
+      "requests": 40,
+      "outcomes": {
+        "retained": 27,
+        "scored": 13
+      },
+      "failed": 0,
+      "success_rps": 2.01,
+      "p50_ms": 92,
+      "p95_ms": 837,
+      "p99_ms": 1025,
+      "passed": true
+    },
+    {
+      "mode": "hybrid",
+      "vus": 4,
+      "start_ms": 1798750826734,
+      "end_ms": 1798750846826,
+      "requests": 243,
+      "outcomes": {
+        "retained": 243
+      },
+      "failed": 0,
+      "success_rps": 12.09,
+      "p50_ms": 63,
+      "p95_ms": 191,
+      "p99_ms": 285,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 4,
+      "start_ms": 1798750849561,
+      "end_ms": 1798750870231,
+      "requests": 106,
+      "outcomes": {
+        "retained": 71,
+        "scored": 22,
+        "busy": 13
+      },
+      "failed": 13,
+      "success_rps": 4.5,
+      "p50_ms": 135,
+      "p95_ms": 1889,
+      "p99_ms": 2028,
+      "passed": false
+    },
+    {
+      "mode": "hybrid",
+      "vus": 8,
+      "start_ms": 1798750872877,
+      "end_ms": 1798750892915,
+      "requests": 456,
+      "outcomes": {
+        "retained": 456
+      },
+      "failed": 0,
+      "success_rps": 22.76,
+      "p50_ms": 88,
+      "p95_ms": 201,
+      "p99_ms": 261,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 8,
+      "start_ms": 1798750895527,
+      "end_ms": 1798750915951,
+      "requests": 182,
+      "outcomes": {
+        "retained": 121,
+        "transport": 1,
+        "busy": 47,
+        "scored": 13
+      },
+      "failed": 48,
+      "success_rps": 6.56,
+      "p50_ms": 198,
+      "p95_ms": 2300,
+      "p99_ms": 4216,
+      "passed": false
+    },
+    {
+      "mode": "hybrid",
+      "vus": 16,
+      "start_ms": 1798750918636,
+      "end_ms": 1798750938781,
+      "requests": 712,
+      "outcomes": {
+        "retained": 704,
+        "transport": 8
+      },
+      "failed": 8,
+      "success_rps": 34.95,
+      "p50_ms": 170,
+      "p95_ms": 395,
+      "p99_ms": 474,
+      "passed": false
+    }
+  ]
+}

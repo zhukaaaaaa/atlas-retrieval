@@ -1,48 +1,81 @@
-# Atlas | Multilingual retrieval lab
+# Atlas · Multilingual search
 
-[**Live demo on AWS**](https://13.127.46.229/) · [Deployed source](https://github.com/zhukaaaaaa/atlas-retrieval/tree/9173c70d741c89bf63be75df271d25bd5f7d12fb)
+Search 234,908 cities in Kazakh, Russian and English. Atlas shows how lexical matching, multilingual embeddings and a second ranking pass change the results for the same query.
 
-Try `Алматы Қазақстан` and switch between Hybrid, BM25 and MiniLM to compare rankings. The demo uses BM25 over 234,908 city records and MiniLM embeddings for the 5,000 most populous cities. It runs in Docker on Amazon EC2 behind Nginx with HTTPS.
+[**Try the AWS demo**](https://13.127.46.229/) · [Run the experiments](EXPERIMENTS.md) · [Load test](monitoring/direct_results.svg) · [Release checks](RELEASE.md)
 
-Search city records and a small set of crawled pages in English, Russian and Kazakh. Compare the candidate ranks behind each hybrid result in the browser or fetch the text through a local JSON API.
+The AWS demo runs the [earlier build](https://github.com/zhukaaaaaa/atlas-retrieval/tree/9173c70d741c89bf63be75df271d25bd5f7d12fb). Try `Алматы Қазақстан` and switch between BM25, MiniLM and Hybrid. The optional cross-encoder, Redis and monitoring stack run locally.
 
-## Reproduce the demo
+## One query, three rankings
 
-Python 3.13 with SQLite FTS5. Run from this directory in a virtual environment.
+`Қостанай қаласы` means “the city of Kostanay”. On the local index, the first two retrieval methods both miss Kostanay at rank one. The cross-encoder scores the query together with each candidate and recovers it.
 
-    python -m pip install -r requirements.txt
-    python model.py
-    python crawl.py https://docs.python.org/3/ 4
-    python build.py
-    python dense.py
-    python -m unittest
-    python evaluate.py
-    python app.py
+| Local mode | First | Second | Third |
+|---|---|---|---|
+| BM25 | Taza | Dikirnis | Berbera |
+| Hybrid | Taza | Tsentralnyi | Dikirnis |
+| Adaptive | **Kostanay** | Taza | Tsentralnyi |
 
-Open http://127.0.0.1:8765/ or call GET /search?q=Almaty&mode=hybrid&k=5 and GET /contents/140519 using an ID returned by search. Modes: bm25, dense, hybrid. k ranges from 1 to 50. IDs are local to each build. Stop the server before rebuilding and always regenerate vectors after build.py.
+Always reranking has a downside. For `Орал Қазақстан` it moved Oral from first to tenth. Adaptive keeps the top match if all query tokens already appear in its title, description or aliases. [Compare all 45 development queries](rerank_results.json).
 
-## Design
+## Architecture
 
-- GeoNames via geonamescache, population threshold 500. Babel supplies translated country names. Alternate place names support different scripts. Population and capital labels reflect the dataset snapshot and can be stale.
-- Optional bounded breadth-first HTML crawl. Trusted single origin, no redirects, robots.txt checks, minimum one second between requests, exact text deduplication. Each successful run replaces the previous page sample. Live pages can change.
-- SQLite FTS5 BM25 searches titles, descriptions and aliases (weights 6/1/2). Query tokens use OR, without morphological analysis.
-- Quantized multilingual MiniLM on CPU. Mean pooling, L2 normalization and exhaustive cosine similarity over the 5,000 most populous city records plus crawled pages. Text is truncated to 64 tokens. Run python dense.py 250000 to expand coverage at higher compute and memory cost.
-- Hybrid uses reciprocal rank fusion over two top-60 lists with constant 12. Dense-only matches for unrelated queries can be weak. No relevance cutoff.
+```mermaid
+flowchart TD
+    A[Browser or JSON client] --> B[FastAPI and Uvicorn]
+    B --> C{Redis cache hit?}
+    C -->|Yes| R[Ranked results]
+    C -->|Miss or disabled| D[Choose retrieval mode]
+    D --> F[SQLite FTS5 · 234,908 cities]
+    D --> G[MiniLM · 5,000 cities]
+    F --> H[Reciprocal rank fusion]
+    G --> H
+    H --> I[Resolve explicit capital questions]
+    I -->|Hybrid or confident match| R
+    I -->|Uncertain Adaptive match| J[Batch up to 2 requests · top 16 each]
+    J -->|Admitted| K[ONNX cross-encoder]
+    J -->|Queue full or deadline| R
+    K --> R
+    B -. metrics .-> P[Prometheus]
+    P --> Q[Grafana]
+```
 
-## Local experiment
+The diagram follows the hybrid path. BM25 and MiniLM can also run independently. A structured capital match stays first. When Adaptive falls back, the API sets `fallback` to `hybrid` and skips the cache write.
 
-234,908 city records and 3 Python documentation pages. 5,003 dense vectors. One warmup per mode then 18 sequential in-process queries. See results.json for individual ranks and times.
+## What changed on unseen cities?
 
-| Mode | Recall@10 | nDCG@10 | Median ms | p95 ms |
+[72 fixed queries](city_holdout.tsv) cover 24 cities absent from the development sets. Each query has one expected GeoNames ID. On the full lexical index with 5,003 dense vectors, Adaptive improved first-place hits from **46 to 55**. It also lost one top-ten hit and increased median latency.
+
+| Pipeline | First / 72 | Top ten / 72 | nDCG@10 | Median |
 |---|---:|---:|---:|---:|
-| BM25 | .333 | .333 | 8.25 | 68.82 |
-| MiniLM | .722 | .694 | 4.57 | 7.50 |
-| Hybrid | .833 | .662 | 9.22 | 53.78 |
+| Hybrid | 46 | 65 | 0.790 | 79 ms |
+| Adaptive | 55 | 64 | 0.834 | 220 ms |
 
-Fusion returned the target in 15 of 18 top tens, but ranked some hits lower than MiniLM. The dataset contains six city targets with three language variants each and one relevant GeoNames ID per query. All targets are in the dense subset. This favors dense retrieval. The modes search different candidate pools. With only 18 measurements p95 is the maximum. These are smoke tests, not production estimates. Next experiment: compare identical candidate pools and add independently judged queries covering smaller towns and web pages.
+A separate [dense-only comparison](embedding_results.json) used the same 512 cities for all encoders. BGE-M3 found 71 of 72 targets in the top ten at a median of 97 ms. E5 Small found 69 at 15 ms. The serving model remains MiniLM. [Methods and per-language results](EXPERIMENTS.md#unseen-cities-local).
 
-SQLite and vectors occupy 98,537,554 bytes. With model and tokenizer the runtime files total 233,928,593 bytes. At an illustrative USD 0.10 per decimal GB per month this is USD 0.0234/month for one copy, excluding backups, source data, compute and traffic.
+## Run locally
 
-## Sources
+Use Python 3.13 with SQLite FTS5 in a fresh virtual environment. Run from the repository root.
 
-[GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reformatted with localized country names and aliases. [Python documentation](https://docs.python.org/3/) sampled at build time. [MiniLM ONNX weights](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2). Generated data and weights are excluded from Git.
+```sh
+python -m pip install -r requirements.txt
+python model.py
+python build.py
+python dense.py
+python -m unittest
+python app.py
+```
+
+Open [Atlas](http://127.0.0.1:8765/) or [request five results](http://127.0.0.1:8765/search?q=Almaty&mode=hybrid&k=5). To try Adaptive, stop the server, run `python rerank_model.py` and start it with `ATLAS_RERANK=1`. In PowerShell use `$env:ATLAS_RERANK="1"` before `python app.py`.
+
+[Docker instructions](EXPERIMENTS.md#run-the-city-only-container) · [Windows monitoring stack](EXPERIMENTS.md#local-search-dashboard) · [Data and model credits](EXPERIMENTS.md#sources)
+
+## Load and graceful degradation
+
+At 16 virtual users the uncached Adaptive run returned 506 valid responses. It used the model 8 times and fell back under load 161 times. The remaining 337 requests kept the initial ranking. A successful HTTP response alone cannot measure search quality.
+
+![Local k6 results without Redis, including fallback counts](monitoring/direct_results.svg)
+
+The [Redis run](monitoring/redis_results.svg) repeated six queries with a 250 ms pause. It served 4,364 of 4,411 requests from cache. These local timings describe a hot cache, and real query diversity can change the outcome substantially.
+
+City data comes from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Atlas adds localized country names, aliases and ranking metadata.

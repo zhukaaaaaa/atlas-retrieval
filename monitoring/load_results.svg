@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="800" viewBox="0 0 1040 800">
+<rect width="1040" height="800" fill="#f6f7f2"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#132e2d">
+<text x="40" y="45" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">ATLAS   /   SEARCH ENGINEERING                                      LOCAL CPU     •     k6</text>
+<text x="40" y="94" font-size="36" font-weight="700" fill="#132e2d" text-anchor="start">Search performance under load</text>
+<text x="774" y="92" font-size="16" font-weight="600" fill="#00796b" text-anchor="start">● Hybrid</text>
+<text x="884" y="92" font-size="16" font-weight="600" fill="#a24d14" text-anchor="start">● Adaptive</text>
+<text x="40" y="148" font-size="19" font-weight="600" fill="#132e2d" text-anchor="start">Successful searches  /  p95 ms</text>
+<path d="M95 338h390" stroke="#c7d4cc"/>
+<text x="85" y="343" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">0.0</text>
+<path d="M95 263.5h390" stroke="#c7d4cc"/>
+<text x="85" y="268.5" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">1150.0</text>
+<path d="M95 189h390" stroke="#c7d4cc"/>
+<text x="85" y="194" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">2300.0</text>
+<text x="141" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">1 VU</text>
+<rect x="114" y="330.61478260869563" width="25" height="7.385217391304348" fill="#00796b"/>
+<rect x="142" y="283.7769565217391" width="25" height="54.22304347826087" fill="#a24d14"/>
+<text x="239" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">4 VU</text>
+<rect x="212" y="325.62652173913045" width="25" height="12.373478260869565" fill="#00796b"/>
+<rect x="240" y="215.62565217391304" width="25" height="122.37434782608696" fill="#a24d14"/>
+<text x="337" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">8 VU</text>
+<rect x="310" y="324.97869565217394" width="25" height="13.021304347826087" fill="#00796b"/>
+<rect x="338" y="189.0" width="25" height="149.0" fill="#a24d14"/>
+<text x="435" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">16 VU</text>
+<rect x="408" y="312.4108695652174" width="25" height="25.589130434782607" fill="#00796b"/>
+<text x="535" y="148" font-size="19" font-weight="600" fill="#132e2d" text-anchor="start">Successful searches  /  second</text>
+<path d="M590 338h390" stroke="#c7d4cc"/>
+<text x="580" y="343" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">0.0</text>
+<path d="M590 263.5h390" stroke="#c7d4cc"/>
+<text x="580" y="268.5" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">17.5</text>
+<path d="M590 189h390" stroke="#c7d4cc"/>
+<text x="580" y="194" font-size="13" font-weight="400" fill="#132e2d" text-anchor="end">35.0</text>
+<text x="636" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">1 VU</text>
+<rect x="609" y="323.84606580829757" width="25" height="14.15393419170243" fill="#00796b"/>
+<rect x="637" y="329.43090128755364" width="25" height="8.56909871244635" fill="#a24d14"/>
+<text x="734" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">4 VU</text>
+<rect x="707" y="286.4575107296137" width="25" height="51.54248927038626" fill="#00796b"/>
+<rect x="735" y="318.81545064377684" width="25" height="19.184549356223176" fill="#a24d14"/>
+<text x="832" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">8 VU</text>
+<rect x="805" y="240.96881258941346" width="25" height="97.03118741058655" fill="#00796b"/>
+<rect x="833" y="310.03319027181686" width="25" height="27.966809728183115" fill="#a24d14"/>
+<text x="930" y="363" font-size="14" font-weight="400" fill="#132e2d" text-anchor="middle">16 VU</text>
+<rect x="903" y="189.0" width="25" height="149.0" fill="#00796b"/>
+<text x="42" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">VU</text>
+<text x="130" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">Mode</text>
+<text x="290" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">Requests</text>
+<text x="420" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">Failed</text>
+<text x="530" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">p50 ms</text>
+<text x="650" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">p95 ms</text>
+<text x="765" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">p99 ms</text>
+<text x="890" y="415" font-size="15" font-weight="700" fill="#132e2d" text-anchor="start">OK / sec</text>
+<path d="M40 427h955" stroke="#d8dfd8"/>
+<text x="42" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">1</text>
+<text x="130" y="450" font-size="16" font-weight="600" fill="#00796b" text-anchor="start">Hybrid</text>
+<text x="290" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">66</text>
+<text x="420" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">0</text>
+<text x="530" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">44</text>
+<text x="650" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">114</text>
+<text x="765" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">127</text>
+<text x="890" y="450" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">3.32</text>
+<path d="M40 459h955" stroke="#d8dfd8"/>
+<text x="42" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">1</text>
+<text x="130" y="482" font-size="16" font-weight="600" fill="#a24d14" text-anchor="start">Adaptive</text>
+<text x="290" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">40</text>
+<text x="420" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">0</text>
+<text x="530" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">92</text>
+<text x="650" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">837</text>
+<text x="765" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">1025</text>
+<text x="890" y="482" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">2.01</text>
+<path d="M40 491h955" stroke="#d8dfd8"/>
+<text x="42" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">4</text>
+<text x="130" y="514" font-size="16" font-weight="600" fill="#00796b" text-anchor="start">Hybrid</text>
+<text x="290" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">243</text>
+<text x="420" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">0</text>
+<text x="530" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">63</text>
+<text x="650" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">191</text>
+<text x="765" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">285</text>
+<text x="890" y="514" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">12.09</text>
+<path d="M40 523h955" stroke="#d8dfd8"/>
+<text x="42" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">4</text>
+<text x="130" y="546" font-size="16" font-weight="600" fill="#a24d14" text-anchor="start">Adaptive</text>
+<text x="290" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">106</text>
+<text x="420" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">13</text>
+<text x="530" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">135</text>
+<text x="650" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">1889</text>
+<text x="765" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">2028</text>
+<text x="890" y="546" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">4.5</text>
+<path d="M40 555h955" stroke="#d8dfd8"/>
+<text x="42" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">8</text>
+<text x="130" y="578" font-size="16" font-weight="600" fill="#00796b" text-anchor="start">Hybrid</text>
+<text x="290" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">456</text>
+<text x="420" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">0</text>
+<text x="530" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">88</text>
+<text x="650" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">201</text>
+<text x="765" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">261</text>
+<text x="890" y="578" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">22.76</text>
+<path d="M40 587h955" stroke="#d8dfd8"/>
+<text x="42" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">8</text>
+<text x="130" y="610" font-size="16" font-weight="600" fill="#a24d14" text-anchor="start">Adaptive</text>
+<text x="290" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">182</text>
+<text x="420" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">48</text>
+<text x="530" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">198</text>
+<text x="650" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">2300</text>
+<text x="765" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">4216</text>
+<text x="890" y="610" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">6.56</text>
+<path d="M40 619h955" stroke="#d8dfd8"/>
+<text x="42" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">16</text>
+<text x="130" y="642" font-size="16" font-weight="600" fill="#00796b" text-anchor="start">Hybrid</text>
+<text x="290" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">712</text>
+<text x="420" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">8</text>
+<text x="530" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">170</text>
+<text x="650" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">395</text>
+<text x="765" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">474</text>
+<text x="890" y="642" font-size="16" font-weight="400" fill="#132e2d" text-anchor="start">34.95</text>
+<text x="40" y="730" font-size="15" font-weight="400" fill="#132e2d" text-anchor="start">20 seconds per stage   /   250 ms pause per virtual user   /   6 queries across English, Kazakh and Russian</text>
+<text x="40" y="759" font-size="14" font-weight="400" fill="#132e2d" text-anchor="start">Client timings from one local run. Missing stages indicate an early stop. The server and k6 share the same CPU.</text>
+</g></svg>

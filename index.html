@@ -17,10 +17,14 @@ async function search(){
  $('section').replaceChildren()
  try{
  const r=await fetch('/search?'+new URLSearchParams({q:$('input').value,mode:$('select').value}))
+ if(r.status===503){if(n===seq)$('#stats').textContent='Reranker unavailable. Try Hybrid.';return}
  if(!r.ok)throw Error()
  const d=await r.json()
  if(n!==seq)return
  $('#stats').textContent=d.results.length+' hits shown · '+d.ms+' ms · '+d.total.toLocaleString()+' records / '+d.dense.toLocaleString()+' vectors'
+ if(d.cache==='hit')$('#stats').textContent+=' · Redis hit'
+ if(d.fallback)$('#stats').textContent+=' · Model busy, Hybrid fallback'
+ else if($('select').value==='adaptive')$('#stats').textContent+=d.results.some(x=>Number.isFinite(x.logit))?' · Cross-encoder ranking':' · Hybrid retained'
  for(const x of d.results){
  const el=document.createElement('article')
  el.innerHTML='<div><a target="_blank" rel="noopener"></a><small></small></div><p></p>'
@@ -29,6 +33,7 @@ async function search(){
  if(/^https?:/.test(x.url))a.href=x.url
  el.querySelector('p').textContent=x.snippet
  el.querySelector('small').textContent=Object.entries(x.ranks).map(([m,i])=>m+' #'+i).join(' · ')
+ if(Number.isFinite(x.logit))el.querySelector('small').textContent+=' · logit '+x.logit.toFixed(2)
  $('section').append(el)
  }
  }catch{if(n===seq)$('#stats').textContent='Check your query and server.'}

@@ -1,0 +1,20 @@
+name: Atlas service
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build isolated city index and service
+        run: docker build -t atlas:test .
+      - name: Run model and HTTP tests
+        run: docker run --rm atlas:test python -m unittest -v
+      - name: Check container startup and concurrent search
+        run: |
+          docker run --name atlas -d -p 127.0.0.1:8765:8765 atlas:test
+          trap 'docker logs --tail 10 atlas && docker rm -f atlas' EXIT
+          curl --fail --retry 15 --retry-delay 2 --retry-all-errors http://127.0.0.1:8765/ready
+          python3 benchmark.py --count 30 --workers 3

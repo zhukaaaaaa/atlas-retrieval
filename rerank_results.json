@@ -1,0 +1,1146 @@
+{
+  "window": 16,
+  "metrics": {
+    "en": {
+      "hybrid": {
+        "n": 15,
+        "first": 15,
+        "top10": 15,
+        "ndcg10": 1.0,
+        "median_ms": 130.7,
+        "p95_ms": 2172.28
+      },
+      "rerank": {
+        "n": 15,
+        "first": 14,
+        "top10": 15,
+        "ndcg10": 0.9754,
+        "median_ms": 1784.4,
+        "p95_ms": 2999.77
+      },
+      "adaptive": {
+        "n": 15,
+        "first": 15,
+        "top10": 15,
+        "ndcg10": 1.0,
+        "median_ms": 50.09,
+        "p95_ms": 2590.3
+      }
+    },
+    "ru": {
+      "hybrid": {
+        "n": 15,
+        "first": 14,
+        "top10": 14,
+        "ndcg10": 0.9333,
+        "median_ms": 26.8,
+        "p95_ms": 112.65
+      },
+      "rerank": {
+        "n": 15,
+        "first": 12,
+        "top10": 14,
+        "ndcg10": 0.8679,
+        "median_ms": 613.48,
+        "p95_ms": 1911.1
+      },
+      "adaptive": {
+        "n": 15,
+        "first": 14,
+        "top10": 14,
+        "ndcg10": 0.9333,
+        "median_ms": 27.17,
+        "p95_ms": 178.16
+      }
+    },
+    "kk": {
+      "hybrid": {
+        "n": 15,
+        "first": 11,
+        "top10": 12,
+        "ndcg10": 0.7556,
+        "median_ms": 30.76,
+        "p95_ms": 82.26
+      },
+      "rerank": {
+        "n": 15,
+        "first": 11,
+        "top10": 13,
+        "ndcg10": 0.7764,
+        "median_ms": 546.63,
+        "p95_ms": 2083.32
+      },
+      "adaptive": {
+        "n": 15,
+        "first": 13,
+        "top10": 13,
+        "ndcg10": 0.8667,
+        "median_ms": 251.22,
+        "p95_ms": 1185.64
+      }
+    },
+    "all": {
+      "hybrid": {
+        "n": 45,
+        "first": 40,
+        "top10": 41,
+        "ndcg10": 0.8963,
+        "median_ms": 30.81,
+        "p95_ms": 2064.39
+      },
+      "rerank": {
+        "n": 45,
+        "first": 37,
+        "top10": 42,
+        "ndcg10": 0.8732,
+        "median_ms": 624.96,
+        "p95_ms": 2460.18
+      },
+      "adaptive": {
+        "n": 45,
+        "first": 42,
+        "top10": 42,
+        "ndcg10": 0.9333,
+        "median_ms": 32.35,
+        "p95_ms": 1872.65
+      }
+    }
+  },
+  "queries": [
+    {
+      "q": "Almaty Kazakhstan",
+      "lang": "en",
+      "target": 1526384,
+      "adaptive": {
+        "rank": 1,
+        "ms": 39.26,
+        "first": "Almaty",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 569.23,
+        "first": "Almaty",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 28.44,
+        "first": "Almaty",
+        "scored": false
+      }
+    },
+    {
+      "q": "Алма-Ата Казахстан",
+      "lang": "ru",
+      "target": 1526384,
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.0,
+        "first": "Almaty",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 640.1,
+        "first": "Almaty",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 30.75,
+        "first": "Almaty",
+        "scored": false
+      }
+    },
+    {
+      "q": "Алматы Қазақстан",
+      "lang": "kk",
+      "target": 1526384,
+      "adaptive": {
+        "rank": 1,
+        "ms": 31.46,
+        "first": "Almaty",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 461.56,
+        "first": "Almaty",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 28.24,
+        "first": "Almaty",
+        "scored": false
+      }
+    },
+    {
+      "q": "Shymkent city",
+      "lang": "en",
+      "target": 1518980,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2172.28,
+        "first": "Shymkent",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2460.18,
+        "first": "Shymkent",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1741.07,
+        "first": "Shymkent",
+        "scored": false
+      }
+    },
+    {
+      "q": "Чимкент",
+      "lang": "ru",
+      "target": 1518980,
+      "adaptive": {
+        "rank": 1,
+        "ms": 19.38,
+        "first": "Shymkent",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 594.47,
+        "first": "Shymkent",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 23.36,
+        "first": "Shymkent",
+        "scored": false
+      }
+    },
+    {
+      "q": "Шымкент қаласы",
+      "lang": "kk",
+      "target": 1518980,
+      "hybrid": {
+        "rank": null,
+        "ms": 31.33,
+        "first": "Taza",
+        "scored": false
+      },
+      "rerank": {
+        "rank": null,
+        "ms": 636.14,
+        "first": "Kuntsevo",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": null,
+        "ms": 516.35,
+        "first": "Kuntsevo",
+        "scored": true
+      }
+    },
+    {
+      "q": "Aktobe Kazakhstan",
+      "lang": "en",
+      "target": 610611,
+      "adaptive": {
+        "rank": 1,
+        "ms": 36.76,
+        "first": "Aktobe",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 652.73,
+        "first": "Aktobe",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.66,
+        "first": "Aktobe",
+        "scored": false
+      }
+    },
+    {
+      "q": "Актюбинск",
+      "lang": "ru",
+      "target": 610611,
+      "hybrid": {
+        "rank": 1,
+        "ms": 27.19,
+        "first": "Aktobe",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 506.93,
+        "first": "Aktobe",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 23.56,
+        "first": "Aktobe",
+        "scored": false
+      }
+    },
+    {
+      "q": "Ақтөбе Қазақстан",
+      "lang": "kk",
+      "target": 610611,
+      "adaptive": {
+        "rank": 1,
+        "ms": 27.29,
+        "first": "Aktobe",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 6,
+        "ms": 497.02,
+        "first": "Shetpe",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 29.73,
+        "first": "Aktobe",
+        "scored": false
+      }
+    },
+    {
+      "q": "Karaganda city",
+      "lang": "en",
+      "target": 609655,
+      "hybrid": {
+        "rank": 1,
+        "ms": 1990.0,
+        "first": "Karagandy",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 2,
+        "ms": 2205.97,
+        "first": "Kajansi",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1877.23,
+        "first": "Karagandy",
+        "scored": false
+      }
+    },
+    {
+      "q": "Караганда Казахстан",
+      "lang": "ru",
+      "target": 609655,
+      "adaptive": {
+        "rank": 1,
+        "ms": 23.3,
+        "first": "Karagandy",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 588.71,
+        "first": "Karagandy",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.94,
+        "first": "Karagandy",
+        "scored": false
+      }
+    },
+    {
+      "q": "Қарағанды қаласы",
+      "lang": "kk",
+      "target": 609655,
+      "hybrid": {
+        "rank": 1,
+        "ms": 32.67,
+        "first": "Karagandy",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 605.61,
+        "first": "Karagandy",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 528.19,
+        "first": "Karagandy",
+        "scored": true
+      }
+    },
+    {
+      "q": "Taraz Kazakhstan",
+      "lang": "en",
+      "target": 1516905,
+      "adaptive": {
+        "rank": 1,
+        "ms": 27.78,
+        "first": "Taraz",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 625.71,
+        "first": "Taraz",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 27.93,
+        "first": "Taraz",
+        "scored": false
+      }
+    },
+    {
+      "q": "Джамбул",
+      "lang": "ru",
+      "target": 1516905,
+      "hybrid": {
+        "rank": null,
+        "ms": 23.98,
+        "first": "Dzhambul",
+        "scored": false
+      },
+      "rerank": {
+        "rank": null,
+        "ms": 458.0,
+        "first": "Dzhambul",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": null,
+        "ms": 23.07,
+        "first": "Dzhambul",
+        "scored": false
+      }
+    },
+    {
+      "q": "Тараз Қазақстан",
+      "lang": "kk",
+      "target": 1516905,
+      "adaptive": {
+        "rank": 1,
+        "ms": 29.27,
+        "first": "Taraz",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 484.05,
+        "first": "Taraz",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 31.71,
+        "first": "Taraz",
+        "scored": false
+      }
+    },
+    {
+      "q": "Kyzylorda city",
+      "lang": "en",
+      "target": 1519922,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2006.19,
+        "first": "Kyzylorda",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2472.98,
+        "first": "Kyzylorda",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1872.65,
+        "first": "Kyzylorda",
+        "scored": false
+      }
+    },
+    {
+      "q": "Кызылорда",
+      "lang": "ru",
+      "target": 1519922,
+      "adaptive": {
+        "rank": 1,
+        "ms": 23.23,
+        "first": "Kyzylorda",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 605.49,
+        "first": "Kyzylorda",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 25.79,
+        "first": "Kyzylorda",
+        "scored": false
+      }
+    },
+    {
+      "q": "Қызылорда қаласы",
+      "lang": "kk",
+      "target": 1519922,
+      "hybrid": {
+        "rank": null,
+        "ms": 30.76,
+        "first": "Taza",
+        "scored": false
+      },
+      "rerank": {
+        "rank": null,
+        "ms": 709.43,
+        "first": "Zhytomyr",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": null,
+        "ms": 603.07,
+        "first": "Zhytomyr",
+        "scored": true
+      }
+    },
+    {
+      "q": "Oral Kazakhstan",
+      "lang": "en",
+      "target": 608668,
+      "adaptive": {
+        "rank": 1,
+        "ms": 32.35,
+        "first": "Oral",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 681.85,
+        "first": "Oral",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 33.16,
+        "first": "Oral",
+        "scored": false
+      }
+    },
+    {
+      "q": "Уральск Казахстан",
+      "lang": "ru",
+      "target": 608668,
+      "hybrid": {
+        "rank": 1,
+        "ms": 32.72,
+        "first": "Oral",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 5,
+        "ms": 617.14,
+        "first": "Kegen",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 29.63,
+        "first": "Oral",
+        "scored": false
+      }
+    },
+    {
+      "q": "Орал Қазақстан",
+      "lang": "kk",
+      "target": 608668,
+      "adaptive": {
+        "rank": 1,
+        "ms": 26.88,
+        "first": "Oral",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 10,
+        "ms": 479.29,
+        "first": "Yevlakh",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.43,
+        "first": "Oral",
+        "scored": false
+      }
+    },
+    {
+      "q": "Pavlodar city",
+      "lang": "en",
+      "target": 1520240,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2020.94,
+        "first": "Pavlodar",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2393.8,
+        "first": "Pavlodar",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1839.73,
+        "first": "Pavlodar",
+        "scored": false
+      }
+    },
+    {
+      "q": "Павлодар",
+      "lang": "ru",
+      "target": 1520240,
+      "adaptive": {
+        "rank": 1,
+        "ms": 21.95,
+        "first": "Pavlodar",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 607.87,
+        "first": "Pavlodar",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 25.64,
+        "first": "Pavlodar",
+        "scored": false
+      }
+    },
+    {
+      "q": "Павлодар қаласы",
+      "lang": "kk",
+      "target": 1520240,
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.81,
+        "first": "Pavlodar",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 481.85,
+        "first": "Pavlodar",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 491.71,
+        "first": "Pavlodar",
+        "scored": true
+      }
+    },
+    {
+      "q": "Semey Kazakhstan",
+      "lang": "en",
+      "target": 1519422,
+      "adaptive": {
+        "rank": 1,
+        "ms": 37.96,
+        "first": "Semey",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 697.89,
+        "first": "Semey",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 34.76,
+        "first": "Semey",
+        "scored": false
+      }
+    },
+    {
+      "q": "Семипалатинск",
+      "lang": "ru",
+      "target": 1519422,
+      "hybrid": {
+        "rank": 1,
+        "ms": 22.9,
+        "first": "Semey",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 2,
+        "ms": 542.53,
+        "first": "Hargeysa",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 27.17,
+        "first": "Semey",
+        "scored": false
+      }
+    },
+    {
+      "q": "Семей Қазақстан",
+      "lang": "kk",
+      "target": 1519422,
+      "adaptive": {
+        "rank": 1,
+        "ms": 29.03,
+        "first": "Semey",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 527.0,
+        "first": "Semey",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 27.63,
+        "first": "Semey",
+        "scored": false
+      }
+    },
+    {
+      "q": "Atyrau city",
+      "lang": "en",
+      "target": 610529,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2064.39,
+        "first": "Atyrau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2431.65,
+        "first": "Atyrau",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1834.17,
+        "first": "Atyrau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Атырау Казахстан",
+      "lang": "ru",
+      "target": 610529,
+      "adaptive": {
+        "rank": 1,
+        "ms": 19.93,
+        "first": "Atyrau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 618.38,
+        "first": "Atyrau",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 25.8,
+        "first": "Atyrau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Атырау қаласы",
+      "lang": "kk",
+      "target": 610529,
+      "hybrid": {
+        "rank": 7,
+        "ms": 26.79,
+        "first": "Taza",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 546.63,
+        "first": "Atyrau",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 517.53,
+        "first": "Atyrau",
+        "scored": true
+      }
+    },
+    {
+      "q": "Turkistan Kazakhstan",
+      "lang": "en",
+      "target": 1517945,
+      "adaptive": {
+        "rank": 1,
+        "ms": 28.16,
+        "first": "Turkistan",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 523.81,
+        "first": "Turkistan",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 31.65,
+        "first": "Turkistan",
+        "scored": false
+      }
+    },
+    {
+      "q": "Туркестан Казахстан",
+      "lang": "ru",
+      "target": 1517945,
+      "hybrid": {
+        "rank": 1,
+        "ms": 25.48,
+        "first": "Turkistan",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 613.48,
+        "first": "Turkistan",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 31.47,
+        "first": "Turkistan",
+        "scored": false
+      }
+    },
+    {
+      "q": "Түркістан Қазақстан",
+      "lang": "kk",
+      "target": 1517945,
+      "adaptive": {
+        "rank": 1,
+        "ms": 23.35,
+        "first": "Turkistan",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 488.66,
+        "first": "Turkistan",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 29.74,
+        "first": "Turkistan",
+        "scored": false
+      }
+    },
+    {
+      "q": "Kostanay city",
+      "lang": "en",
+      "target": 1519928,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2058.23,
+        "first": "Kostanay",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2266.33,
+        "first": "Kostanay",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1816.15,
+        "first": "Kostanay",
+        "scored": false
+      }
+    },
+    {
+      "q": "Кустанай",
+      "lang": "ru",
+      "target": 1519928,
+      "adaptive": {
+        "rank": 1,
+        "ms": 27.75,
+        "first": "Kostanay",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 664.64,
+        "first": "Kostanay",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 26.8,
+        "first": "Kostanay",
+        "scored": false
+      }
+    },
+    {
+      "q": "Қостанай қаласы",
+      "lang": "kk",
+      "target": 1519928,
+      "hybrid": {
+        "rank": null,
+        "ms": 24.66,
+        "first": "Taza",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 697.52,
+        "first": "Kostanay",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 611.08,
+        "first": "Kostanay",
+        "scored": true
+      }
+    },
+    {
+      "q": "Petropavl Kazakhstan",
+      "lang": "en",
+      "target": 1520172,
+      "adaptive": {
+        "rank": 1,
+        "ms": 30.48,
+        "first": "Petropavl",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 559.19,
+        "first": "Petropavl",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 24.24,
+        "first": "Petropavl",
+        "scored": false
+      }
+    },
+    {
+      "q": "Петропавловск Казахстан",
+      "lang": "ru",
+      "target": 1520172,
+      "hybrid": {
+        "rank": 1,
+        "ms": 30.83,
+        "first": "Petropavl",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 624.96,
+        "first": "Petropavl",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 30.01,
+        "first": "Petropavl",
+        "scored": false
+      }
+    },
+    {
+      "q": "Петропавл Қазақстан",
+      "lang": "kk",
+      "target": 1520172,
+      "adaptive": {
+        "rank": 1,
+        "ms": 42.21,
+        "first": "Petropavl",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 678.33,
+        "first": "Petropavl",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 34.9,
+        "first": "Petropavl",
+        "scored": false
+      }
+    },
+    {
+      "q": "Kokshetau city",
+      "lang": "en",
+      "target": 1522203,
+      "hybrid": {
+        "rank": 1,
+        "ms": 2101.68,
+        "first": "Kokshetau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2999.77,
+        "first": "Kokshetau",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 2590.3,
+        "first": "Kokshetau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Кокшетау",
+      "lang": "ru",
+      "target": 1522203,
+      "adaptive": {
+        "rank": 1,
+        "ms": 34.62,
+        "first": "Kokshetau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 861.94,
+        "first": "Kokshetau",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 50.86,
+        "first": "Kokshetau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Көкшетау қаласы",
+      "lang": "kk",
+      "target": 1522203,
+      "hybrid": {
+        "rank": 1,
+        "ms": 44.05,
+        "first": "Kokshetau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 1418.97,
+        "first": "Kokshetau",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 1185.64,
+        "first": "Kokshetau",
+        "scored": true
+      }
+    },
+    {
+      "q": "Aktau Kazakhstan",
+      "lang": "en",
+      "target": 610612,
+      "adaptive": {
+        "rank": 1,
+        "ms": 50.09,
+        "first": "Aktau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 1784.4,
+        "first": "Aktau",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 130.7,
+        "first": "Aktau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Актау Казахстан",
+      "lang": "ru",
+      "target": 610612,
+      "hybrid": {
+        "rank": 1,
+        "ms": 112.65,
+        "first": "Aktau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 1911.1,
+        "first": "Aktau",
+        "scored": true
+      },
+      "adaptive": {
+        "rank": 1,
+        "ms": 178.16,
+        "first": "Aktau",
+        "scored": false
+      }
+    },
+    {
+      "q": "Ақтау Қазақстан",
+      "lang": "kk",
+      "target": 610612,
+      "adaptive": {
+        "rank": 1,
+        "ms": 251.22,
+        "first": "Aktau",
+        "scored": false
+      },
+      "rerank": {
+        "rank": 1,
+        "ms": 2083.32,
+        "first": "Aktau",
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "ms": 82.26,
+        "first": "Aktau",
+        "scored": false
+      }
+    }
+  ]
+}

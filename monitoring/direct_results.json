@@ -1,0 +1,143 @@
+{
+  "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+  "seconds": 20,
+  "pause_ms": 250,
+  "stages": [
+    {
+      "mode": "hybrid",
+      "vus": 1,
+      "start_ms": 1798751524717,
+      "end_ms": 1798751544618,
+      "requests": 65,
+      "outcomes": {
+        "retained": 65
+      },
+      "failed": 0,
+      "success_rps": 3.27,
+      "p50_ms": 47,
+      "p95_ms": 125,
+      "p99_ms": 141,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 1,
+      "start_ms": 1798751547157,
+      "end_ms": 1798751567761,
+      "requests": 35,
+      "outcomes": {
+        "retained": 23,
+        "scored": 12
+      },
+      "failed": 0,
+      "success_rps": 1.7,
+      "p50_ms": 99,
+      "p95_ms": 1032,
+      "p99_ms": 1098,
+      "passed": false
+    },
+    {
+      "mode": "hybrid",
+      "vus": 4,
+      "start_ms": 1798751570294,
+      "end_ms": 1798751590267,
+      "requests": 250,
+      "outcomes": {
+        "retained": 250
+      },
+      "failed": 0,
+      "success_rps": 12.52,
+      "p50_ms": 56,
+      "p95_ms": 148,
+      "p99_ms": 168,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 4,
+      "start_ms": 1798751592882,
+      "end_ms": 1798751612940,
+      "requests": 148,
+      "outcomes": {
+        "retained": 98,
+        "fallback": 34,
+        "scored": 16
+      },
+      "failed": 0,
+      "success_rps": 7.38,
+      "p50_ms": 163,
+      "p95_ms": 1597,
+      "p99_ms": 2295,
+      "passed": false
+    },
+    {
+      "mode": "hybrid",
+      "vus": 8,
+      "start_ms": 1798751619443,
+      "end_ms": 1798751639538,
+      "requests": 337,
+      "outcomes": {
+        "retained": 337
+      },
+      "failed": 0,
+      "success_rps": 16.77,
+      "p50_ms": 155,
+      "p95_ms": 665,
+      "p99_ms": 968,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 8,
+      "start_ms": 1798751642320,
+      "end_ms": 1798751663153,
+      "requests": 349,
+      "outcomes": {
+        "retained": 232,
+        "fallback": 89,
+        "scored": 28
+      },
+      "failed": 0,
+      "success_rps": 16.75,
+      "p50_ms": 134,
+      "p95_ms": 348,
+      "p99_ms": 2066,
+      "passed": true
+    },
+    {
+      "mode": "hybrid",
+      "vus": 16,
+      "start_ms": 1798751665817,
+      "end_ms": 1798751686044,
+      "requests": 687,
+      "outcomes": {
+        "retained": 687
+      },
+      "failed": 0,
+      "success_rps": 33.96,
+      "p50_ms": 195,
+      "p95_ms": 415,
+      "p99_ms": 474,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 16,
+      "start_ms": 1798751688821,
+      "end_ms": 1798751709196,
+      "requests": 506,
+      "outcomes": {
+        "retained": 337,
+        "fallback": 161,
+        "scored": 8
+      },
+      "failed": 0,
+      "success_rps": 24.83,
+      "p50_ms": 308,
+      "p95_ms": 658,
+      "p99_ms": 3101,
+      "passed": true
+    }
+  ],
+  "variant": "direct"
+}

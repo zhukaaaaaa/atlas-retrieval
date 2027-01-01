@@ -1,3 +1,4 @@
+import argparse
 from app import Search
 import math,statistics,json
 from pathlib import Path
@@ -9,7 +10,10 @@ cases=[
 ('en','Tashkent Uzbekistan','Tashkent'),('ru','Ташкент Узбекистан','Tashkent'),('kk','Ташкент Өзбекстан','Tashkent'),
 ('en','capital of Italy','Rome'),('ru','столица Италии','Rome'),('kk','Италия астанасы','Rome')]
 ids=dict(Almaty=1526384,Paris=2988507,Tokyo=1850147,Berlin=2950159,Tashkent=1512569,Rome=3169070)
-engine=Search()
+parser = argparse.ArgumentParser()
+parser.add_argument('--baseline', action='store_true', help='Disable capital lookup')
+baseline = parser.parse_args().baseline
+engine=Search(capital_lookup=not baseline)
 report={}
 for mode in ['bm25','dense','hybrid']:
     rows=[]
@@ -24,4 +28,5 @@ for mode in ['bm25','dense','hybrid']:
     print(mode,metrics)
     report[mode]=dict(metrics=metrics,queries=rows)
 report['bytes']={p.name:p.stat().st_size for p in Path('data').iterdir() if p.suffix in ('.npz','.db','.onnx','.json')}
-Path('results.json').write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf8')
+Path('baseline_run.json' if baseline else 'updated_run.json').write_text(
+    json.dumps(report,indent=2,ensure_ascii=False),encoding='utf8')

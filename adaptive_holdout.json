@@ -1,0 +1,1305 @@
+{
+  "holdout": "f3944d784450dd9643d3d9dc14e2a9ba83f2f904ce12c4bc0bfc33b9852ead76",
+  "metrics": {
+    "en": {
+      "hybrid": {
+        "n": 24,
+        "first": 12,
+        "top10": 23,
+        "ndcg10": 0.7622,
+        "median_ms": 111.11,
+        "p95_ms": 295.68
+      },
+      "adaptive": {
+        "n": 24,
+        "first": 14,
+        "top10": 22,
+        "ndcg10": 0.7667,
+        "median_ms": 174.16500000000002,
+        "p95_ms": 836.26
+      }
+    },
+    "ru": {
+      "hybrid": {
+        "n": 24,
+        "first": 20,
+        "top10": 23,
+        "ndcg10": 0.9039,
+        "median_ms": 61.625,
+        "p95_ms": 288.3
+      },
+      "adaptive": {
+        "n": 24,
+        "first": 23,
+        "top10": 23,
+        "ndcg10": 0.9583,
+        "median_ms": 135.915,
+        "p95_ms": 944.21
+      }
+    },
+    "kk": {
+      "hybrid": {
+        "n": 24,
+        "first": 14,
+        "top10": 19,
+        "ndcg10": 0.7039,
+        "median_ms": 69.48,
+        "p95_ms": 241.47
+      },
+      "adaptive": {
+        "n": 24,
+        "first": 18,
+        "top10": 19,
+        "ndcg10": 0.7763,
+        "median_ms": 743.095,
+        "p95_ms": 978.97
+      }
+    },
+    "all": {
+      "hybrid": {
+        "n": 72,
+        "first": 46,
+        "top10": 65,
+        "ndcg10": 0.79,
+        "median_ms": 78.945,
+        "p95_ms": 290.98
+      },
+      "adaptive": {
+        "n": 72,
+        "first": 55,
+        "top10": 64,
+        "ndcg10": 0.8338,
+        "median_ms": 219.59,
+        "p95_ms": 978.97
+      }
+    }
+  },
+  "queries": [
+    {
+      "target": 1796236,
+      "lang": "en",
+      "q": "Shanghai China",
+      "adaptive": {
+        "rank": 2,
+        "first": "Niucheng",
+        "ms": 301.57,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "Niucheng",
+        "ms": 295.68,
+        "scored": false
+      }
+    },
+    {
+      "target": 1796236,
+      "lang": "ru",
+      "q": "Шанхай Китай",
+      "hybrid": {
+        "rank": 1,
+        "first": "Shanghai",
+        "ms": 303.6,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Shanghai",
+        "ms": 220.15,
+        "scored": false
+      }
+    },
+    {
+      "target": 1796236,
+      "lang": "kk",
+      "q": "Шанхай Қытай",
+      "adaptive": {
+        "rank": 1,
+        "first": "Shanghai",
+        "ms": 219.03,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Shanghai",
+        "ms": 220.09,
+        "scored": false
+      }
+    },
+    {
+      "target": 1795565,
+      "lang": "en",
+      "q": "Shenzhen",
+      "hybrid": {
+        "rank": 1,
+        "first": "Shenzhen",
+        "ms": 55.56,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Shenzhen",
+        "ms": 23.22,
+        "scored": false
+      }
+    },
+    {
+      "target": 1795565,
+      "lang": "ru",
+      "q": "Шэньчжэнь",
+      "adaptive": {
+        "rank": 1,
+        "first": "Shenzhen",
+        "ms": 30.69,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Shenzhen",
+        "ms": 23.14,
+        "scored": false
+      }
+    },
+    {
+      "target": 1795565,
+      "lang": "kk",
+      "q": "Шэньчжэнь қаласы",
+      "hybrid": {
+        "rank": null,
+        "first": "Taza",
+        "ms": 60.31,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "Chengde",
+        "ms": 887.54,
+        "scored": true
+      }
+    },
+    {
+      "target": 1809858,
+      "lang": "en",
+      "q": "Canton China",
+      "adaptive": {
+        "rank": null,
+        "first": "El Cantón",
+        "ms": 1175.69,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": null,
+        "first": "El Cantón",
+        "ms": 337.06,
+        "scored": false
+      }
+    },
+    {
+      "target": 1809858,
+      "lang": "ru",
+      "q": "Гуанчжоу",
+      "hybrid": {
+        "rank": 1,
+        "first": "Guangzhou",
+        "ms": 71.93,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Guangzhou",
+        "ms": 44.57,
+        "scored": false
+      }
+    },
+    {
+      "target": 1809858,
+      "lang": "kk",
+      "q": "Гуанчжоу Қытай",
+      "adaptive": {
+        "rank": 1,
+        "first": "Guangzhou",
+        "ms": 314.65,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Guangzhou",
+        "ms": 263.22,
+        "scored": false
+      }
+    },
+    {
+      "target": 745044,
+      "lang": "en",
+      "q": "Istanbul Turkey",
+      "hybrid": {
+        "rank": 1,
+        "first": "Istanbul",
+        "ms": 103.96,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Istanbul",
+        "ms": 600.68,
+        "scored": true
+      }
+    },
+    {
+      "target": 745044,
+      "lang": "ru",
+      "q": "Стамбул Турция",
+      "adaptive": {
+        "rank": 1,
+        "first": "Istanbul",
+        "ms": 122.67,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Istanbul",
+        "ms": 98.19,
+        "scored": false
+      }
+    },
+    {
+      "target": 745044,
+      "lang": "kk",
+      "q": "Ыстанбұл Түркия",
+      "hybrid": {
+        "rank": null,
+        "first": "Günbaşı",
+        "ms": 122.97,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "As Sinbillāwayn",
+        "ms": 818.88,
+        "scored": true
+      }
+    },
+    {
+      "target": 2332459,
+      "lang": "en",
+      "q": "Lagos Nigeria",
+      "adaptive": {
+        "rank": 2,
+        "first": "Lagos Island",
+        "ms": 150.17,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "Lagos Island",
+        "ms": 57.66,
+        "scored": false
+      }
+    },
+    {
+      "target": 2332459,
+      "lang": "ru",
+      "q": "Лагос в Нигерии",
+      "hybrid": {
+        "rank": 1,
+        "first": "Lagos",
+        "ms": 86.3,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Lagos",
+        "ms": 910.22,
+        "scored": true
+      }
+    },
+    {
+      "target": 2332459,
+      "lang": "kk",
+      "q": "Нигериядағы Лагос",
+      "adaptive": {
+        "rank": 1,
+        "first": "Lagos",
+        "ms": 756.23,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Lagos",
+        "ms": 36.36,
+        "scored": false
+      }
+    },
+    {
+      "target": 1566083,
+      "lang": "en",
+      "q": "Saigon Vietnam",
+      "hybrid": {
+        "rank": 2,
+        "first": "Thuận Thanh",
+        "ms": 49.09,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "Đồng Hới",
+        "ms": 621.41,
+        "scored": true
+      }
+    },
+    {
+      "target": 1566083,
+      "lang": "ru",
+      "q": "Хошимин Вьетнам",
+      "adaptive": {
+        "rank": null,
+        "first": "Kiến An",
+        "ms": 705.76,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": null,
+        "first": "Thuận Thanh",
+        "ms": 47.42,
+        "scored": false
+      }
+    },
+    {
+      "target": 1566083,
+      "lang": "kk",
+      "q": "Хошимин қаласы",
+      "hybrid": {
+        "rank": null,
+        "first": "Taza",
+        "ms": 48.9,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "Hekinan",
+        "ms": 872.15,
+        "scored": true
+      }
+    },
+    {
+      "target": 1275339,
+      "lang": "en",
+      "q": "Bombay India",
+      "adaptive": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 176.3,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 151.9,
+        "scored": false
+      }
+    },
+    {
+      "target": 1275339,
+      "lang": "ru",
+      "q": "Мумбаи Индия",
+      "hybrid": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 161.07,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 149.16,
+        "scored": false
+      }
+    },
+    {
+      "target": 1275339,
+      "lang": "kk",
+      "q": "Мумбай Үндістан",
+      "adaptive": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 160.69,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Mumbai",
+        "ms": 116.32,
+        "scored": false
+      }
+    },
+    {
+      "target": 3448439,
+      "lang": "en",
+      "q": "Sao Paulo Brazil",
+      "hybrid": {
+        "rank": 3,
+        "first": "Sao Lucas",
+        "ms": 118.26,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "São Paulo",
+        "ms": 699.07,
+        "scored": true
+      }
+    },
+    {
+      "target": 3448439,
+      "lang": "ru",
+      "q": "Сан-Паулу",
+      "adaptive": {
+        "rank": 1,
+        "first": "São Paulo",
+        "ms": 83.96,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "São Paulo",
+        "ms": 87.46,
+        "scored": false
+      }
+    },
+    {
+      "target": 3448439,
+      "lang": "kk",
+      "q": "Сан-Паулу Бразилия",
+      "hybrid": {
+        "rank": 1,
+        "first": "São Paulo",
+        "ms": 238.96,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "São Paulo",
+        "ms": 218.98,
+        "scored": false
+      }
+    },
+    {
+      "target": 1174872,
+      "lang": "en",
+      "q": "Karachi Pakistan",
+      "adaptive": {
+        "rank": 4,
+        "first": "Dhirkot",
+        "ms": 87.32,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 4,
+        "first": "Dhirkot",
+        "ms": 59.86,
+        "scored": false
+      }
+    },
+    {
+      "target": 1174872,
+      "lang": "ru",
+      "q": "Карачи Пакистан",
+      "hybrid": {
+        "rank": 1,
+        "first": "Karachi",
+        "ms": 65.0,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Karachi",
+        "ms": 74.74,
+        "scored": false
+      }
+    },
+    {
+      "target": 1174872,
+      "lang": "kk",
+      "q": "Карачи Пәкістан",
+      "adaptive": {
+        "rank": 1,
+        "first": "Karachi",
+        "ms": 70.73,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Karachi",
+        "ms": 94.81,
+        "scored": false
+      }
+    },
+    {
+      "target": 993800,
+      "lang": "en",
+      "q": "Johannesburg",
+      "hybrid": {
+        "rank": 1,
+        "first": "Johannesburg",
+        "ms": 64.84,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Johannesburg",
+        "ms": 52.32,
+        "scored": false
+      }
+    },
+    {
+      "target": 993800,
+      "lang": "ru",
+      "q": "Йоханнесбург",
+      "adaptive": {
+        "rank": 1,
+        "first": "Johannesburg",
+        "ms": 55.18,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Johannesburg",
+        "ms": 38.57,
+        "scored": false
+      }
+    },
+    {
+      "target": 993800,
+      "lang": "kk",
+      "q": "Йоханнесбург қаласы",
+      "hybrid": {
+        "rank": null,
+        "first": "Taza",
+        "ms": 53.79,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "Hekinan",
+        "ms": 729.96,
+        "scored": true
+      }
+    },
+    {
+      "target": 1808926,
+      "lang": "en",
+      "q": "Hangzhou China",
+      "adaptive": {
+        "rank": 1,
+        "first": "Hangzhou",
+        "ms": 262.04,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Hangzhou",
+        "ms": 283.25,
+        "scored": false
+      }
+    },
+    {
+      "target": 1808926,
+      "lang": "ru",
+      "q": "Ханчжоу Китай",
+      "hybrid": {
+        "rank": 2,
+        "first": "Jiangyou",
+        "ms": 272.3,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Hangzhou",
+        "ms": 887.43,
+        "scored": true
+      }
+    },
+    {
+      "target": 1808926,
+      "lang": "kk",
+      "q": "Ханчжоу Қытай",
+      "adaptive": {
+        "rank": 1,
+        "first": "Hangzhou",
+        "ms": 978.97,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "Jiangyou",
+        "ms": 241.47,
+        "scored": false
+      }
+    },
+    {
+      "target": 5128581,
+      "lang": "en",
+      "q": "NYC USA",
+      "hybrid": {
+        "rank": 2,
+        "first": "Manhattan",
+        "ms": 43.08,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "New York City",
+        "ms": 636.42,
+        "scored": true
+      }
+    },
+    {
+      "target": 5128581,
+      "lang": "ru",
+      "q": "Нью-Йорк США",
+      "adaptive": {
+        "rank": 1,
+        "first": "New York City",
+        "ms": 873.64,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "New York City",
+        "ms": 40.92,
+        "scored": false
+      }
+    },
+    {
+      "target": 5128581,
+      "lang": "kk",
+      "q": "Нью-Йорк АҚШ",
+      "hybrid": {
+        "rank": 1,
+        "first": "New York City",
+        "ms": 47.86,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "New York City",
+        "ms": 775.02,
+        "scored": true
+      }
+    },
+    {
+      "target": 1277333,
+      "lang": "en",
+      "q": "Bangalore India",
+      "adaptive": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 136.33,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 155.78,
+        "scored": false
+      }
+    },
+    {
+      "target": 1277333,
+      "lang": "ru",
+      "q": "Бангалор Индия",
+      "hybrid": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 180.49,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 152.43,
+        "scored": false
+      }
+    },
+    {
+      "target": 1277333,
+      "lang": "kk",
+      "q": "Бангалор Үндістан",
+      "adaptive": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 158.67,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Bengaluru",
+        "ms": 155.23,
+        "scored": false
+      }
+    },
+    {
+      "target": 3451190,
+      "lang": "en",
+      "q": "Rio Brazil",
+      "hybrid": {
+        "rank": 8,
+        "first": "Rio das Ostras",
+        "ms": 122.86,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 8,
+        "first": "Rio das Ostras",
+        "ms": 119.97,
+        "scored": false
+      }
+    },
+    {
+      "target": 3451190,
+      "lang": "ru",
+      "q": "Рио-де-Жанейро",
+      "adaptive": {
+        "rank": 1,
+        "first": "Rio de Janeiro",
+        "ms": 79.73,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Rio de Janeiro",
+        "ms": 52.77,
+        "scored": false
+      }
+    },
+    {
+      "target": 3451190,
+      "lang": "kk",
+      "q": "Рио-де-Жанейро Бразилия",
+      "hybrid": {
+        "rank": 1,
+        "first": "Rio de Janeiro",
+        "ms": 119.68,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Rio de Janeiro",
+        "ms": 120.63,
+        "scored": false
+      }
+    },
+    {
+      "target": 2147714,
+      "lang": "en",
+      "q": "Sydney Australia",
+      "adaptive": {
+        "rank": 2,
+        "first": "Sydney Olympic Park",
+        "ms": 86.78,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "Sydney Olympic Park",
+        "ms": 80.19,
+        "scored": false
+      }
+    },
+    {
+      "target": 2147714,
+      "lang": "ru",
+      "q": "Сидней Австралия",
+      "hybrid": {
+        "rank": 1,
+        "first": "Sydney",
+        "ms": 94.08,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Sydney",
+        "ms": 78.48,
+        "scored": false
+      }
+    },
+    {
+      "target": 2147714,
+      "lang": "kk",
+      "q": "Сидней Аустралия",
+      "adaptive": {
+        "rank": 1,
+        "first": "Sydney",
+        "ms": 87.04,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Sydney",
+        "ms": 77.7,
+        "scored": false
+      }
+    },
+    {
+      "target": 2158177,
+      "lang": "en",
+      "q": "Melbourne Australia",
+      "hybrid": {
+        "rank": 2,
+        "first": "Melbourne Airport",
+        "ms": 80.3,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 2,
+        "first": "Melbourne Airport",
+        "ms": 76.53,
+        "scored": false
+      }
+    },
+    {
+      "target": 2158177,
+      "lang": "ru",
+      "q": "Мельбурн в Австралии",
+      "adaptive": {
+        "rank": 1,
+        "first": "Melbourne",
+        "ms": 989.67,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Melbourne",
+        "ms": 57.9,
+        "scored": false
+      }
+    },
+    {
+      "target": 2158177,
+      "lang": "kk",
+      "q": "Аустралиядағы Мельбурн",
+      "hybrid": {
+        "rank": 1,
+        "first": "Melbourne",
+        "ms": 48.5,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Melbourne",
+        "ms": 772.25,
+        "scored": true
+      }
+    },
+    {
+      "target": 498817,
+      "lang": "en",
+      "q": "St Petersburg Russia",
+      "adaptive": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 158.12,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 144.06,
+        "scored": false
+      }
+    },
+    {
+      "target": 498817,
+      "lang": "ru",
+      "q": "Ленинград",
+      "hybrid": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 32.78,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 30.45,
+        "scored": false
+      }
+    },
+    {
+      "target": 498817,
+      "lang": "kk",
+      "q": "Санкт-Петербург Ресей",
+      "adaptive": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 120.56,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Saint Petersburg",
+        "ms": 122.58,
+        "scored": false
+      }
+    },
+    {
+      "target": 361058,
+      "lang": "en",
+      "q": "Alexandria Egypt",
+      "hybrid": {
+        "rank": 1,
+        "first": "Alexandria",
+        "ms": 43.24,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Alexandria",
+        "ms": 48.46,
+        "scored": false
+      }
+    },
+    {
+      "target": 361058,
+      "lang": "ru",
+      "q": "Александрия Египет",
+      "adaptive": {
+        "rank": 1,
+        "first": "Alexandria",
+        "ms": 651.97,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 4,
+        "first": "Sinnūris",
+        "ms": 35.43,
+        "scored": false
+      }
+    },
+    {
+      "target": 361058,
+      "lang": "kk",
+      "q": "Александрия Мысыр",
+      "hybrid": {
+        "rank": 3,
+        "first": "Sinnūris",
+        "ms": 42.04,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 2,
+        "first": "Aleksandriya",
+        "ms": 974.85,
+        "scored": true
+      }
+    },
+    {
+      "target": 3369157,
+      "lang": "en",
+      "q": "Cape Town South Africa",
+      "adaptive": {
+        "rank": 1,
+        "first": "Cape Town",
+        "ms": 292.4,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Cape Town",
+        "ms": 285.28,
+        "scored": false
+      }
+    },
+    {
+      "target": 3369157,
+      "lang": "ru",
+      "q": "Кейптаун",
+      "hybrid": {
+        "rank": 1,
+        "first": "Cape Town",
+        "ms": 34.68,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Cape Town",
+        "ms": 37.28,
+        "scored": false
+      }
+    },
+    {
+      "target": 3369157,
+      "lang": "kk",
+      "q": "Кейптаун қаласы",
+      "adaptive": {
+        "rank": 1,
+        "first": "Cape Town",
+        "ms": 675.36,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "Taza",
+        "ms": 35.88,
+        "scored": false
+      }
+    },
+    {
+      "target": 1275004,
+      "lang": "en",
+      "q": "Calcutta India",
+      "hybrid": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 144.25,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 172.03,
+        "scored": false
+      }
+    },
+    {
+      "target": 1275004,
+      "lang": "ru",
+      "q": "Калькутта",
+      "adaptive": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 45.48,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 37.88,
+        "scored": false
+      }
+    },
+    {
+      "target": 1275004,
+      "lang": "kk",
+      "q": "Калькутта қаласы",
+      "hybrid": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 38.57,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Kolkata",
+        "ms": 768.28,
+        "scored": true
+      }
+    },
+    {
+      "target": 5368361,
+      "lang": "en",
+      "q": "Los Angeles California",
+      "adaptive": {
+        "rank": 1,
+        "first": "Los Angeles",
+        "ms": 692.9,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Los Angeles",
+        "ms": 128.19,
+        "scored": false
+      }
+    },
+    {
+      "target": 5368361,
+      "lang": "ru",
+      "q": "Лос-Анджелес США",
+      "hybrid": {
+        "rank": 2,
+        "first": "East Los Angeles",
+        "ms": 46.37,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Los Angeles",
+        "ms": 944.21,
+        "scored": true
+      }
+    },
+    {
+      "target": 5368361,
+      "lang": "kk",
+      "q": "Лос-Анджелес АҚШ",
+      "adaptive": {
+        "rank": 1,
+        "first": "Los Angeles",
+        "ms": 837.19,
+        "scored": true
+      },
+      "hybrid": {
+        "rank": 2,
+        "first": "East Los Angeles",
+        "ms": 36.64,
+        "scored": false
+      }
+    },
+    {
+      "target": 292223,
+      "lang": "en",
+      "q": "Dubai UAE",
+      "hybrid": {
+        "rank": 2,
+        "first": "Dubai Investments Park",
+        "ms": 41.71,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 3,
+        "first": "Dubai Sports City",
+        "ms": 836.26,
+        "scored": true
+      }
+    },
+    {
+      "target": 292223,
+      "lang": "ru",
+      "q": "Дубай ОАЭ",
+      "adaptive": {
+        "rank": 1,
+        "first": "Dubai",
+        "ms": 70.54,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Dubai",
+        "ms": 58.65,
+        "scored": false
+      }
+    },
+    {
+      "target": 292223,
+      "lang": "kk",
+      "q": "Дубай БАӘ",
+      "hybrid": {
+        "rank": 3,
+        "first": "Dubai Marina",
+        "ms": 46.83,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Dubai",
+        "ms": 1028.42,
+        "scored": true
+      }
+    },
+    {
+      "target": 1838524,
+      "lang": "en",
+      "q": "Busan South Korea",
+      "adaptive": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 97.81,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 96.93,
+        "scored": false
+      }
+    },
+    {
+      "target": 1838524,
+      "lang": "ru",
+      "q": "Пусан Южная Корея",
+      "hybrid": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 64.6,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 833.6,
+        "scored": true
+      }
+    },
+    {
+      "target": 1838524,
+      "lang": "kk",
+      "q": "Пусан Оңтүстік Корея",
+      "adaptive": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 56.8,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Busan",
+        "ms": 61.26,
+        "scored": false
+      }
+    },
+    {
+      "target": 1529102,
+      "lang": "en",
+      "q": "Urumqi China",
+      "hybrid": {
+        "rank": 2,
+        "first": "Puqiakeqi",
+        "ms": 290.98,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": 2,
+        "first": "Puqiakeqi",
+        "ms": 288.38,
+        "scored": false
+      }
+    },
+    {
+      "target": 1529102,
+      "lang": "ru",
+      "q": "Урумчи Китай",
+      "adaptive": {
+        "rank": 1,
+        "first": "Ürümqi",
+        "ms": 278.7,
+        "scored": false
+      },
+      "hybrid": {
+        "rank": 1,
+        "first": "Ürümqi",
+        "ms": 288.3,
+        "scored": false
+      }
+    },
+    {
+      "target": 1529102,
+      "lang": "kk",
+      "q": "Үрімші Қытай",
+      "hybrid": {
+        "rank": null,
+        "first": "Niucheng",
+        "ms": 207.64,
+        "scored": false
+      },
+      "adaptive": {
+        "rank": null,
+        "first": "Yinfeng",
+        "ms": 917.06,
+        "scored": true
+      }
+    }
+  ],
+  "docs": 234911,
+  "vectors": 5003
+}

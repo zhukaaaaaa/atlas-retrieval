@@ -1,0 +1,26 @@
+# Transitive dependencies from the Python 3.13 resolution
+charset-normalizer==3.5.3
+huggingface_hub==0.36.2
+idna==3.22
+urllib3==2.8.1
+annotated-doc==0.0.7
+anyio==4.17.0
+certifi==2026.11.20
+click==8.5.1
+fsspec==2026.9.0
+h11==0.16.0
+opentelemetry-api==1.46.2
+packaging==26.4
+protobuf==7.37.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+annotated-types==0.9.0
+PyYAML==6.0.5
+soupsieve==4.1.6
+starlette==1.11.2
+tqdm==4.70.2
+typing_extensions==4.16.0
+typing-inspection==0.4.5
+colorama==0.4.6
+filelock==4.7.0
+flatbuffers==26.12.11

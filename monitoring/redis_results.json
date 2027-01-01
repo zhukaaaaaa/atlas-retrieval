@@ -1,0 +1,143 @@
+{
+  "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+  "seconds": 20,
+  "pause_ms": 250,
+  "stages": [
+    {
+      "mode": "hybrid",
+      "vus": 1,
+      "start_ms": 1798751746247,
+      "end_ms": 1798751766186,
+      "requests": 76,
+      "outcomes": {
+        "retained": 6,
+        "hit": 70
+      },
+      "failed": 0,
+      "success_rps": 3.81,
+      "p50_ms": 10,
+      "p95_ms": 49,
+      "p99_ms": 134,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 1,
+      "start_ms": 1798751768601,
+      "end_ms": 1798751788452,
+      "requests": 73,
+      "outcomes": {
+        "retained": 4,
+        "scored": 2,
+        "hit": 67
+      },
+      "failed": 0,
+      "success_rps": 3.68,
+      "p50_ms": 9,
+      "p95_ms": 48,
+      "p99_ms": 759,
+      "passed": true
+    },
+    {
+      "mode": "hybrid",
+      "vus": 4,
+      "start_ms": 1798751790863,
+      "end_ms": 1798751810818,
+      "requests": 308,
+      "outcomes": {
+        "hit": 308
+      },
+      "failed": 0,
+      "success_rps": 15.43,
+      "p50_ms": 10,
+      "p95_ms": 14,
+      "p99_ms": 22,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 4,
+      "start_ms": 1798751813268,
+      "end_ms": 1798751833252,
+      "requests": 308,
+      "outcomes": {
+        "hit": 308
+      },
+      "failed": 0,
+      "success_rps": 15.41,
+      "p50_ms": 11,
+      "p95_ms": 16,
+      "p99_ms": 21,
+      "passed": true
+    },
+    {
+      "mode": "hybrid",
+      "vus": 8,
+      "start_ms": 1798751835711,
+      "end_ms": 1798751855680,
+      "requests": 597,
+      "outcomes": {
+        "hit": 597
+      },
+      "failed": 0,
+      "success_rps": 29.9,
+      "p50_ms": 13,
+      "p95_ms": 45,
+      "p99_ms": 69,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 8,
+      "start_ms": 1798751858180,
+      "end_ms": 1798751878151,
+      "requests": 615,
+      "outcomes": {
+        "hit": 615
+      },
+      "failed": 0,
+      "success_rps": 30.79,
+      "p50_ms": 11,
+      "p95_ms": 17,
+      "p99_ms": 43,
+      "passed": true
+    },
+    {
+      "mode": "hybrid",
+      "vus": 16,
+      "start_ms": 1798751880667,
+      "end_ms": 1798751900639,
+      "requests": 1221,
+      "outcomes": {
+        "retained": 15,
+        "hit": 1206
+      },
+      "failed": 0,
+      "success_rps": 61.14,
+      "p50_ms": 11,
+      "p95_ms": 19,
+      "p99_ms": 108,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "vus": 16,
+      "start_ms": 1798751903269,
+      "end_ms": 1798751923223,
+      "requests": 1213,
+      "outcomes": {
+        "retained": 9,
+        "hit": 1193,
+        "fallback": 8,
+        "scored": 3
+      },
+      "failed": 0,
+      "success_rps": 60.79,
+      "p50_ms": 9,
+      "p95_ms": 24,
+      "p99_ms": 141,
+      "passed": true
+    }
+  ],
+  "variant": "redis"
+}

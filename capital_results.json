@@ -1,0 +1,2162 @@
+{
+  "metrics": {
+    "en": {
+      "baseline": {
+        "n": 100,
+        "first": 1,
+        "top10": 94,
+        "ndcg10": 0.5708
+      },
+      "updated": {
+        "n": 100,
+        "first": 100,
+        "top10": 100,
+        "ndcg10": 1.0
+      }
+    },
+    "ru": {
+      "baseline": {
+        "n": 100,
+        "first": 0,
+        "top10": 93,
+        "ndcg10": 0.5595
+      },
+      "updated": {
+        "n": 100,
+        "first": 100,
+        "top10": 100,
+        "ndcg10": 1.0
+      }
+    },
+    "kk": {
+      "baseline": {
+        "n": 100,
+        "first": 4,
+        "top10": 39,
+        "ndcg10": 0.2115
+      },
+      "updated": {
+        "n": 100,
+        "first": 100,
+        "top10": 100,
+        "ndcg10": 1.0
+      }
+    },
+    "all": {
+      "baseline": {
+        "n": 300,
+        "first": 5,
+        "top10": 226,
+        "ndcg10": 0.4473
+      },
+      "updated": {
+        "n": 300,
+        "first": 300,
+        "top10": 300,
+        "ndcg10": 1.0
+      }
+    }
+  },
+  "queries": [
+    {
+      "lang": "en",
+      "q": "capital of Kazakhstan",
+      "target": "1526273",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Kazakhstan?",
+      "target": "1526273",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Казахстана",
+      "target": "1526273",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Казахстана?",
+      "target": "1526273",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қазақстан астанасы",
+      "target": "1526273",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қазақстанның елордасы",
+      "target": "1526273",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Kyrgyzstan",
+      "target": "1528675",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Kyrgyzstan?",
+      "target": "1528675",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Киргизии",
+      "target": "1528675",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Киргизии?",
+      "target": "1528675",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қырғызстан астанасы",
+      "target": "1528675",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қырғызстанның елордасы",
+      "target": "1528675",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Uzbekistan",
+      "target": "1512569",
+      "baseline": 8,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Uzbekistan?",
+      "target": "1512569",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Узбекистана",
+      "target": "1512569",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Узбекистана?",
+      "target": "1512569",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Өзбекстан астанасы",
+      "target": "1512569",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Өзбекстанның елордасы",
+      "target": "1512569",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Tajikistan",
+      "target": "1221874",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Tajikistan?",
+      "target": "1221874",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Таджикистана",
+      "target": "1221874",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Таджикистана?",
+      "target": "1221874",
+      "baseline": 8,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Тәжікстан астанасы",
+      "target": "1221874",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Тәжікстанның елордасы",
+      "target": "1221874",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Turkmenistan",
+      "target": "162183",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Turkmenistan?",
+      "target": "162183",
+      "baseline": 8,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Туркменистана",
+      "target": "162183",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Туркменистана?",
+      "target": "162183",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Түрікменстан астанасы",
+      "target": "162183",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Түрікменстанның елордасы",
+      "target": "162183",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Azerbaijan",
+      "target": "587084",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Azerbaijan?",
+      "target": "587084",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Азербайджана",
+      "target": "587084",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Азербайджана?",
+      "target": "587084",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Әзірбайжан астанасы",
+      "target": "587084",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Әзірбайжанның елордасы",
+      "target": "587084",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Armenia",
+      "target": "616052",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Armenia?",
+      "target": "616052",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Армении",
+      "target": "616052",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Армении?",
+      "target": "616052",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Армения астанасы",
+      "target": "616052",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Арменияның елордасы",
+      "target": "616052",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Georgia",
+      "target": "611717",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Georgia?",
+      "target": "611717",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Грузии",
+      "target": "611717",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Грузии?",
+      "target": "611717",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Грузия астанасы",
+      "target": "611717",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Грузияның елордасы",
+      "target": "611717",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Turkey",
+      "target": "323786",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Turkey?",
+      "target": "323786",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Турции",
+      "target": "323786",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Турции?",
+      "target": "323786",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Түркия астанасы",
+      "target": "323786",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Түркияның елордасы",
+      "target": "323786",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of China",
+      "target": "1816670",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of China?",
+      "target": "1816670",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Китая",
+      "target": "1816670",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Китая?",
+      "target": "1816670",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қытай астанасы",
+      "target": "1816670",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Қытайдың елордасы",
+      "target": "1816670",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Japan",
+      "target": "1850147",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Japan?",
+      "target": "1850147",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Японии",
+      "target": "1850147",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Японии?",
+      "target": "1850147",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Жапония астанасы",
+      "target": "1850147",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Жапонияның елордасы",
+      "target": "1850147",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of South Korea",
+      "target": "1835848",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of South Korea?",
+      "target": "1835848",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Южной Кореи",
+      "target": "1835848",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Южной Кореи?",
+      "target": "1835848",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Оңтүстік Корея астанасы",
+      "target": "1835848",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Оңтүстік Кореяның елордасы",
+      "target": "1835848",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of India",
+      "target": "1261481",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of India?",
+      "target": "1261481",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Индии",
+      "target": "1261481",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Индии?",
+      "target": "1261481",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Үндістан астанасы",
+      "target": "1261481",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Үндістанның елордасы",
+      "target": "1261481",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Mongolia",
+      "target": "2028462",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Mongolia?",
+      "target": "2028462",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Монголии",
+      "target": "2028462",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Монголии?",
+      "target": "2028462",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Моңғолия астанасы",
+      "target": "2028462",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Моңғолияның елордасы",
+      "target": "2028462",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Thailand",
+      "target": "1609350",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Thailand?",
+      "target": "1609350",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Таиланда",
+      "target": "1609350",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Таиланда?",
+      "target": "1609350",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Таиланд астанасы",
+      "target": "1609350",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Таиландтың елордасы",
+      "target": "1609350",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Vietnam",
+      "target": "1581130",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Vietnam?",
+      "target": "1581130",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Вьетнама",
+      "target": "1581130",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Вьетнама?",
+      "target": "1581130",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Вьетнам астанасы",
+      "target": "1581130",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Вьетнамның елордасы",
+      "target": "1581130",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Indonesia",
+      "target": "1642911",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Indonesia?",
+      "target": "1642911",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Индонезии",
+      "target": "1642911",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Индонезии?",
+      "target": "1642911",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Индонезия астанасы",
+      "target": "1642911",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Индонезияның елордасы",
+      "target": "1642911",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Philippines",
+      "target": "1701668",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Philippines?",
+      "target": "1701668",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Филиппин",
+      "target": "1701668",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Филиппин?",
+      "target": "1701668",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Филиппин астанасы",
+      "target": "1701668",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Филиппиннің елордасы",
+      "target": "1701668",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Malaysia",
+      "target": "1735161",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Malaysia?",
+      "target": "1735161",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Малайзии",
+      "target": "1735161",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Малайзии?",
+      "target": "1735161",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Малайзия астанасы",
+      "target": "1735161",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Малайзияның елордасы",
+      "target": "1735161",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Nepal",
+      "target": "1283240",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Nepal?",
+      "target": "1283240",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Непала",
+      "target": "1283240",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Непала?",
+      "target": "1283240",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Непал астанасы",
+      "target": "1283240",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Непалдың елордасы",
+      "target": "1283240",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of France",
+      "target": "2988507",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of France?",
+      "target": "2988507",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Франции",
+      "target": "2988507",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Франции?",
+      "target": "2988507",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Франция астанасы",
+      "target": "2988507",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Францияның елордасы",
+      "target": "2988507",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Germany",
+      "target": "2950159",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Germany?",
+      "target": "2950159",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Германии",
+      "target": "2950159",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Германии?",
+      "target": "2950159",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Германия астанасы",
+      "target": "2950159",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Германияның елордасы",
+      "target": "2950159",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Italy",
+      "target": "3169070",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Italy?",
+      "target": "3169070",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Италии",
+      "target": "3169070",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Италии?",
+      "target": "3169070",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Италия астанасы",
+      "target": "3169070",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Италияның елордасы",
+      "target": "3169070",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Spain",
+      "target": "3117735",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Spain?",
+      "target": "3117735",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Испании",
+      "target": "3117735",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Испании?",
+      "target": "3117735",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Испания астанасы",
+      "target": "3117735",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Испанияның елордасы",
+      "target": "3117735",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Portugal",
+      "target": "2267057",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Portugal?",
+      "target": "2267057",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Португалии",
+      "target": "2267057",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Португалии?",
+      "target": "2267057",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Португалия астанасы",
+      "target": "2267057",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Португалияның елордасы",
+      "target": "2267057",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of United Kingdom",
+      "target": "2643743",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of United Kingdom?",
+      "target": "2643743",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Великобритании",
+      "target": "2643743",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Великобритании?",
+      "target": "2643743",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Ұлыбритания астанасы",
+      "target": "2643743",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Ұлыбританияның елордасы",
+      "target": "2643743",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Ireland",
+      "target": "2964574",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Ireland?",
+      "target": "2964574",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Ирландии",
+      "target": "2964574",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Ирландии?",
+      "target": "2964574",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Ирландия астанасы",
+      "target": "2964574",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Ирландияның елордасы",
+      "target": "2964574",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Netherlands",
+      "target": "2759794",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Netherlands?",
+      "target": "2759794",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Нидерландов",
+      "target": "2759794",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Нидерландов?",
+      "target": "2759794",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Нидерланд астанасы",
+      "target": "2759794",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Нидерландтың елордасы",
+      "target": "2759794",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Belgium",
+      "target": "2800866",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Belgium?",
+      "target": "2800866",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Бельгии",
+      "target": "2800866",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Бельгии?",
+      "target": "2800866",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Бельгия астанасы",
+      "target": "2800866",
+      "baseline": 8,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Бельгияның елордасы",
+      "target": "2800866",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Austria",
+      "target": "2761369",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Austria?",
+      "target": "2761369",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Австрии",
+      "target": "2761369",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Австрии?",
+      "target": "2761369",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Аустрия астанасы",
+      "target": "2761369",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Аустрияның елордасы",
+      "target": "2761369",
+      "baseline": 7,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Switzerland",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Switzerland?",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Швейцарии",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Швейцарии?",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Швейцария астанасы",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Швейцарияның елордасы",
+      "target": "2661552",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Poland",
+      "target": "756135",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Poland?",
+      "target": "756135",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Польши",
+      "target": "756135",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Польши?",
+      "target": "756135",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Польша астанасы",
+      "target": "756135",
+      "baseline": 10,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Польшаның елордасы",
+      "target": "756135",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Czechia",
+      "target": "3067696",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Czechia?",
+      "target": "3067696",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Чехии",
+      "target": "3067696",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Чехии?",
+      "target": "3067696",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Чехия астанасы",
+      "target": "3067696",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Чехияның елордасы",
+      "target": "3067696",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Hungary",
+      "target": "3054643",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Hungary?",
+      "target": "3054643",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Венгрии",
+      "target": "3054643",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Венгрии?",
+      "target": "3054643",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Венгрия астанасы",
+      "target": "3054643",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Венгрияның елордасы",
+      "target": "3054643",
+      "baseline": 5,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Romania",
+      "target": "683506",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Romania?",
+      "target": "683506",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Румынии",
+      "target": "683506",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Румынии?",
+      "target": "683506",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Румыния астанасы",
+      "target": "683506",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Румынияның елордасы",
+      "target": "683506",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Bulgaria",
+      "target": "727011",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Bulgaria?",
+      "target": "727011",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Болгарии",
+      "target": "727011",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Болгарии?",
+      "target": "727011",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Болгария астанасы",
+      "target": "727011",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Болгарияның елордасы",
+      "target": "727011",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Serbia",
+      "target": "792680",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Serbia?",
+      "target": "792680",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Сербии",
+      "target": "792680",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Сербии?",
+      "target": "792680",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Сербия астанасы",
+      "target": "792680",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Сербияның елордасы",
+      "target": "792680",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Sweden",
+      "target": "2673730",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Sweden?",
+      "target": "2673730",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Швеции",
+      "target": "2673730",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Швеции?",
+      "target": "2673730",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Швеция астанасы",
+      "target": "2673730",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Швецияның елордасы",
+      "target": "2673730",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Norway",
+      "target": "3143244",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Norway?",
+      "target": "3143244",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Норвегии",
+      "target": "3143244",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Норвегии?",
+      "target": "3143244",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Норвегия астанасы",
+      "target": "3143244",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Норвегияның елордасы",
+      "target": "3143244",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Finland",
+      "target": "658225",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Finland?",
+      "target": "658225",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Финляндии",
+      "target": "658225",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Финляндии?",
+      "target": "658225",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Финляндия астанасы",
+      "target": "658225",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Финляндияның елордасы",
+      "target": "658225",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Denmark",
+      "target": "2618425",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Denmark?",
+      "target": "2618425",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Дании",
+      "target": "2618425",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Дании?",
+      "target": "2618425",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Дания астанасы",
+      "target": "2618425",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Данияның елордасы",
+      "target": "2618425",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Iceland",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Iceland?",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Исландии",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Исландии?",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Исландия астанасы",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Исландияның елордасы",
+      "target": "3413829",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Estonia",
+      "target": "588409",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Estonia?",
+      "target": "588409",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Эстонии",
+      "target": "588409",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Эстонии?",
+      "target": "588409",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Эстония астанасы",
+      "target": "588409",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Эстонияның елордасы",
+      "target": "588409",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Latvia",
+      "target": "456172",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Latvia?",
+      "target": "456172",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Латвии",
+      "target": "456172",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Латвии?",
+      "target": "456172",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Латвия астанасы",
+      "target": "456172",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Латвияның елордасы",
+      "target": "456172",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Lithuania",
+      "target": "593116",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Lithuania?",
+      "target": "593116",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Литвы",
+      "target": "593116",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Литвы?",
+      "target": "593116",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Литва астанасы",
+      "target": "593116",
+      "baseline": 4,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Литваның елордасы",
+      "target": "593116",
+      "baseline": 3,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Canada",
+      "target": "6094817",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Canada?",
+      "target": "6094817",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Канады",
+      "target": "6094817",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Канады?",
+      "target": "6094817",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Канада астанасы",
+      "target": "6094817",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Канаданың елордасы",
+      "target": "6094817",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of United States",
+      "target": "4140963",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of United States?",
+      "target": "4140963",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица США",
+      "target": "4140963",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица США?",
+      "target": "4140963",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "АҚШ астанасы",
+      "target": "4140963",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "АҚШ-тың елордасы",
+      "target": "4140963",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Mexico",
+      "target": "3530597",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Mexico?",
+      "target": "3530597",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Мексики",
+      "target": "3530597",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Мексики?",
+      "target": "3530597",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Мексика астанасы",
+      "target": "3530597",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Мексиканың елордасы",
+      "target": "3530597",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Brazil",
+      "target": "3469058",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Brazil?",
+      "target": "3469058",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Бразилии",
+      "target": "3469058",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Бразилии?",
+      "target": "3469058",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Бразилия астанасы",
+      "target": "3469058",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Бразилияның елордасы",
+      "target": "3469058",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Argentina",
+      "target": "3435910",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Argentina?",
+      "target": "3435910",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Аргентины",
+      "target": "3435910",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Аргентины?",
+      "target": "3435910",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Аргентина астанасы",
+      "target": "3435910",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Аргентинаның елордасы",
+      "target": "3435910",
+      "baseline": null,
+      "updated": 1
+    }
+  ]
+}

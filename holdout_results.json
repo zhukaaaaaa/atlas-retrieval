@@ -1,0 +1,272 @@
+{
+  "metrics": {
+    "en": {
+      "baseline": {
+        "n": 10,
+        "first": 1,
+        "top10": 10,
+        "ndcg10": 0.6129
+      },
+      "updated": {
+        "n": 10,
+        "first": 9,
+        "top10": 10,
+        "ndcg10": 0.9356
+      }
+    },
+    "ru": {
+      "baseline": {
+        "n": 10,
+        "first": 0,
+        "top10": 9,
+        "ndcg10": 0.5273
+      },
+      "updated": {
+        "n": 10,
+        "first": 8,
+        "top10": 10,
+        "ndcg10": 0.9131
+      }
+    },
+    "kk": {
+      "baseline": {
+        "n": 10,
+        "first": 0,
+        "top10": 3,
+        "ndcg10": 0.1276
+      },
+      "updated": {
+        "n": 10,
+        "first": 8,
+        "top10": 9,
+        "ndcg10": 0.8289
+      }
+    },
+    "all": {
+      "baseline": {
+        "n": 30,
+        "first": 1,
+        "top10": 22,
+        "ndcg10": 0.4226
+      },
+      "updated": {
+        "n": 30,
+        "first": 25,
+        "top10": 29,
+        "ndcg10": 0.8925
+      }
+    }
+  },
+  "queries": [
+    {
+      "lang": "en",
+      "q": "What is the capital of Egypt?",
+      "target": "360630",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Египта",
+      "target": "360630",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Мысырдың астанасы",
+      "target": "360630",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "Kenya capital",
+      "target": "184745",
+      "baseline": 6,
+      "updated": 6
+    },
+    {
+      "lang": "ru",
+      "q": "столица Кении",
+      "target": "184745",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Кения астанасы",
+      "target": "184745",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Ethiopia",
+      "target": "344979",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Какая столица Эфиопии?",
+      "target": "344979",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Эфиопияның астанасы",
+      "target": "344979",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Colombia",
+      "target": "3688689",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Колумбия столица",
+      "target": "3688689",
+      "baseline": 3,
+      "updated": 3
+    },
+    {
+      "lang": "kk",
+      "q": "Колумбия елордасы",
+      "target": "3688689",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of Peru?",
+      "target": "3936456",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Перу",
+      "target": "3936456",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Перудің астанасы қай қала?",
+      "target": "3936456",
+      "baseline": 10,
+      "updated": 10
+    },
+    {
+      "lang": "en",
+      "q": "capital of Chile",
+      "target": "3871336",
+      "baseline": 1,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "Столица Чили?",
+      "target": "3871336",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Чили астанасы",
+      "target": "3871336",
+      "baseline": 6,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of UAE",
+      "target": "292968",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица ОАЭ",
+      "target": "292968",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "БАӘ астанасы",
+      "target": "292968",
+      "baseline": null,
+      "updated": null
+    },
+    {
+      "lang": "en",
+      "q": "capital of Qatar",
+      "target": "290030",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Катара",
+      "target": "290030",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Катардың астанасы",
+      "target": "290030",
+      "baseline": null,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "capital of Greece",
+      "target": "264371",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Греции",
+      "target": "264371",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "kk",
+      "q": "Грекияның астанасы",
+      "target": "264371",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "en",
+      "q": "What is the capital of New Zealand?",
+      "target": "2179537",
+      "baseline": 2,
+      "updated": 1
+    },
+    {
+      "lang": "ru",
+      "q": "столица Новой Зеландии",
+      "target": "2179537",
+      "baseline": 2,
+      "updated": 2
+    },
+    {
+      "lang": "kk",
+      "q": "Жаңа Зеландияның астанасы",
+      "target": "2179537",
+      "baseline": null,
+      "updated": 1
+    }
+  ]
+}
