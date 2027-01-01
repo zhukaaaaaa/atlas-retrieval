@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 WORKDIR /srv/atlas
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HOST=0.0.0.0 PORT=8765
-COPY requirements.txt .
+COPY requirements.txt constraints.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 RUN useradd --create-home atlas && chown atlas:atlas /srv/atlas
 USER atlas
