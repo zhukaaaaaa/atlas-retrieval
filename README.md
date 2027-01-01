@@ -4,9 +4,11 @@ Search 234,908 cities in Kazakh, Russian and English. Atlas shows how lexical ma
 
 [**Try the AWS demo**](https://13.127.46.229/) · [Run the experiments](EXPERIMENTS.md) · [Load test](monitoring/direct_results.svg) · [Release checks](RELEASE.md)
 
-The AWS demo runs the [earlier build](https://github.com/zhukaaaaaa/atlas-retrieval/tree/9173c70d741c89bf63be75df271d25bd5f7d12fb). Try `Алматы Қазақстан` and switch between BM25, MiniLM and Hybrid. The optional cross-encoder, Redis and monitoring stack run locally.
+The [AWS build](https://github.com/zhukaaaaaa/atlas-retrieval/tree/1d07b9fcf2352902c52a68051a6cc406ad35a72d) includes the cross-encoder. Try [Almaty with reranking](https://13.127.46.229/search?q=Almaty&mode=rerank&k=1) or search for `столица Франции` in Hybrid mode. Redis and the monitoring stack run locally.
 
 ## One query, three rankings
+
+The AWS and local results differ. In an HTTPS check with `k=10`, Hybrid missed Kostanay in the top ten for `Қостанай қаласы`. Rerank and Adaptive placed it second, behind Taza. The table below reports the local experiment.
 
 `Қостанай қаласы` means “the city of Kostanay”. On the local index, the first two retrieval methods both miss Kostanay at rank one. The cross-encoder scores the query together with each candidate and recovers it.
 

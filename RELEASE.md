@@ -1,6 +1,8 @@
 # Atlas · Release checks
 
-This snapshot was prepared for source review. The public AWS service runs an earlier build. No production rollout or GitHub Actions run is implied.
+The [public EC2 demo](https://13.127.46.229/) runs commit `1d07b9f` with the cross-encoder enabled and Redis disabled. [GitHub Actions](https://github.com/zhukaaaaaa/atlas-retrieval/actions/runs/53126981176) built the default Docker image, ran 22 tests and completed 30 benchmark requests without errors.
+
+After deployment, HTTPS checks returned 200 for the homepage, readiness probe and all three search examples. Rerank returned Almaty first for `Almaty`, and Hybrid returned Paris first for `столица Франции`. Both Adaptive and Rerank returned Kostanay second for `Қостанай қаласы` with `k=10`. The reason for the difference from the local ranking is still unknown.
 
 ## Local verification
 
@@ -9,7 +11,6 @@ This snapshot was prepared for source review. The public AWS service runs an ear
 - Ran pip-audit on the 36 Python packages resolved for Windows. It returned no known advisories or skipped packages at review time. This is a point-in-time check of Python distributions. It does not cover the OS, optional Windows executables, container base image or weights.
 - Ran Bandit on the service, index builder, collector and model loaders. All three findings were reviewed. The two padding tokens and the tokenizer field name `type_ids` are model configuration.
 - Checked the public demo's readiness endpoint and an Almaty search. Checked the local Kostanay example in each ranking mode.
-- The Docker build and GitHub Actions workflow still need an actual run. The local tests reuse prepared data. They do not prove a full container rebuild.
 
 ## Recheck before deployment
 
